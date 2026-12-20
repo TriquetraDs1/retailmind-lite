@@ -213,6 +213,8 @@ so our code hid it. That is the safety check working.
 | `mcp_server.py` | AI assistants | Claude searches the reviews for you |
 
 All three use the same files in `src/`, so a fix in one place helps every door.
+`.streamlit/config.toml` is the paint and lettering of the app: berry for the brand, navy for data, soft white behind.
+Change a colour there, restart the app, and every page follows. `PRODUCT.md` says who the app is for, so design choices have a reason.
 `Dockerfile` is the packing list: it puts the app and its exact libraries in one box that runs on any computer.
 
 **Try it:** run `python -m uvicorn api:app`, open http://127.0.0.1:8000/docs and try `/sentiment`.

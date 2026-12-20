@@ -1,0 +1,26 @@
+# The look of the app. Streamlit reads this file when it starts.
+# Three colours, one job each:
+#   berry       the brand, buttons, and the one thing to notice
+#   navy        data and text
+#   soft white  the background
+
+[theme]
+base = "light"
+primaryColor = "#a3225a"                  # berry: buttons, sliders and links
+backgroundColor = "#fcfafb"               # soft white
+secondaryBackgroundColor = "#eff1f5"      # pale navy: input boxes and chat messages
+textColor = "#1b2b40"                     # very dark navy, easier on the eye than black
+borderColor = "#d5dae2"
+linkColor = "#a3225a"
+font = "Outfit:https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+headingFontWeights = [700, 600, 600]
+headingFontSizes = ["2.25rem", "1.5rem", "1.25rem"]
+baseRadius = "10px"
+chartCategoricalColors = ["#27476b", "#a3225a"]
+
+[theme.sidebar]
+backgroundColor = "#841a46"               # solid berry side menu
+secondaryBackgroundColor = "#9c2c5a"
+textColor = "#fff2f6"
+primaryColor = "#ffd3e1"
+borderColor = "#9c2c5a"

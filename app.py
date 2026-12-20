@@ -12,11 +12,19 @@ import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
-BLUE = "#257de0"
+# Charts are navy, with berry for the one thing to notice. All other colours are in .streamlit/config.toml
+NAVY, BERRY = "#27476b", "#a3225a"
 QUESTIONS_PER_VISIT = 10      # the free Groq plan allows 100 requests a day, shared by all visitors
+EXAMPLES = ["Do any clothes shrink after washing?", "Do buttons fall off?", "What can I wear to the office?"]
 sys.path.insert(0, str(ROOT / "src"))
 
-st.set_page_config(page_title="RetailMind Lite", layout="wide")
+st.set_page_config(page_title="RetailMind Lite", page_icon=":material/storefront:", layout="wide")
+# Two small style rules: stop the page stretching too far on a very wide screen,
+# and make the small notes darker, because they hold the warnings about each model.
+st.html("""<style>
+.stMainBlockContainer {max-width: 1120px}
+[data-testid="stCaptionContainer"] {opacity: 0.85}
+</style>""")
 
 
 @st.cache_data          # read the file once, then remember it
@@ -58,7 +66,7 @@ def short_money(value):
 
 
 def sales_page():
-    st.title("Sales dashboard")
+    st.title("What sells, when and where")
     sales = load_sales()
     first, last = sales["invoice_date"].min().date(), sales["invoice_date"].max().date()
 
@@ -86,42 +94,52 @@ def sales_page():
 
     st.subheader("Revenue by month")
     monthly = view.set_index("invoice_date")["revenue"].resample("MS").sum().reset_index()
-    st.altair_chart(alt.Chart(monthly).mark_line(color=BLUE, point=True).encode(
-        x=alt.X("invoice_date:T", title=None), y=alt.Y("revenue:Q", title="Revenue (£)"),
+    best = monthly.loc[monthly["revenue"].idxmax()]
+    st.write(f"Best month in this view: **{best['invoice_date']:%B %Y}**, with {short_money(best['revenue'])}.")
+    chart = alt.Chart(monthly).encode(
+        x=alt.X("invoice_date:T", title=None, axis=alt.Axis(format="%b %Y", labelOverlap=True)),
+        y=alt.Y("revenue:Q", title="Revenue (£)"),
         tooltip=[alt.Tooltip("invoice_date:T", format="%b %Y", title="Month"),
-                 alt.Tooltip("revenue:Q", format=",.0f", title="Revenue (£)")]))
+                 alt.Tooltip("revenue:Q", format=",.0f", title="Revenue (£)")])
+    is_best = alt.datum.revenue == float(best["revenue"])
+    st.altair_chart(chart.mark_line(color=NAVY, strokeWidth=2.5)
+                    + chart.mark_point(filled=True, opacity=1).encode(
+                        color=alt.condition(is_best, alt.value(BERRY), alt.value(NAVY)),
+                        size=alt.condition(is_best, alt.value(160), alt.value(40))))
     st.caption("The data ends on 9 December 2011, so that month is incomplete.")
 
     st.subheader("Top 10 products")
     top = view.groupby("stock_code").agg(product=("description", "first"), revenue=("revenue", "sum"))
     top = top.nlargest(10, "revenue").reset_index()
-    st.altair_chart(alt.Chart(top).mark_bar(color=BLUE).encode(
+    st.altair_chart(alt.Chart(top).mark_bar(color=NAVY).encode(
         x=alt.X("revenue:Q", title="Revenue (£)"),
         y=alt.Y("product:N", sort="-x", title=None, axis=alt.Axis(labelLimit=320)),
         tooltip=["product", alt.Tooltip("revenue:Q", format=",.0f", title="Revenue (£)")]))
 
 
 def churn_page():
-    st.title("Customer churn")
+    st.title("Customers who may stop buying")
     risk, saved = load_risk(), load_model()
     results = json.loads((ROOT / "outputs" / "churn_results.json").read_text())
     score = next(m for m in results["models"] if m["model"] == results["best_model"])
 
     st.write("Churn means no order in the next 90 days. Scores are as of 10 December 2011, "
              f"made by the {saved['name']} model.")
-    st.info(f"On customers it had never seen, the model was right {score['accuracy']:.0%} of the time. "
-            "Use it to decide who to contact first, not as a certainty.")
+    st.write(f"**On customers it had never seen, the model was right {score['accuracy']:.0%} of the time.** "
+             "Use it to decide who to contact first, not as a certainty.")
     st.caption("The model learned from the busy autumn season. The months after December are quieter, "
                "so real churn is likely to be higher than these scores suggest.")
 
     st.subheader("Customers to contact first")
     minimum = st.slider("Only customers who spent at least (£)", 0, 10000, 1000, step=250)
     view = risk[risk["total_spent"] >= minimum].head(50).reset_index()
+    view["total_spent"] = view["total_spent"].round().astype(int)
+    view["churn_risk"] *= 100           # show 0.79 as 79%
     st.dataframe(view[["customer_id", "churn_risk", "total_spent", "n_orders", "recency_days"]],
                  hide_index=True, column_config={
         "customer_id": st.column_config.NumberColumn("Customer", format="%d"),
-        "churn_risk": st.column_config.ProgressColumn("Churn risk", min_value=0, max_value=1, format="percent"),
-        "total_spent": st.column_config.NumberColumn("Total spent (£)", format="%.0f"),
+        "churn_risk": st.column_config.ProgressColumn("Churn risk", min_value=0, max_value=100, format="%.0f%%"),
+        "total_spent": st.column_config.NumberColumn("Total spent (£)", format="localized"),
         "n_orders": st.column_config.NumberColumn("Orders", format="%d"),
         "recency_days": st.column_config.NumberColumn("Days since last order", format="%d")})
 
@@ -143,7 +161,7 @@ def separate_shop_note():
 def reviews_page():
     from load_reviews import clean_text
 
-    st.title("Clothing reviews")
+    st.title("What customers say")
     separate_shop_note()
 
     st.subheader("Check one review")
@@ -159,7 +177,10 @@ def reviews_page():
     if facts:
         st.subheader("What customers complain about")
         st.write(f"Problems found by an LLM in a sample of {facts['reviews']} reviews. One review can have several.")
-        st.bar_chart(pd.Series(facts["problem_counts"], name="Reviews"), horizontal=True, color=BLUE)
+        problems = pd.DataFrame(facts["problem_counts"].items(), columns=["problem", "reviews"])
+        st.altair_chart(alt.Chart(problems).mark_bar(color=NAVY).encode(
+            x=alt.X("reviews:Q", title="Number of reviews"), y=alt.Y("problem:N", sort="-x", title=None),
+            tooltip=["problem", "reviews"]).properties(height=200))
 
     summaries = read_output("summaries.json")
     if summaries:
@@ -210,22 +231,32 @@ def chat_page():
     # Streamlit reruns this file after every action. session_state is what it remembers in between.
     history = st.session_state.setdefault("history", [])
     for old in history:
-        st.chat_message("user").text(old["question"])
-        with st.chat_message("assistant"):
+        st.chat_message("user", avatar=":material/person:").text(old["question"])
+        with st.chat_message("assistant", avatar=":material/reviews:"):
             st.text(old["answer"])
             show_sources(old["sources"])
 
     if len(history) >= QUESTIONS_PER_VISIT:
         st.info("You have reached the question limit for this visit.")
         return
-    question = st.chat_input("For example: do any clothes shrink?", max_chars=300)
+
+    picked = None
+    if not history:
+        st.write("Pick a question to start, or type your own below. The first answer can take a minute.")
+        for example in EXAMPLES:
+            if st.button(example, icon=":material/chat:"):
+                picked = example
+    question = st.chat_input("Ask about fit, fabric, quality or colour", max_chars=300) or picked
     if question and len(question.strip()) >= 3:
         with st.spinner("Reading the reviews…"):
             history.append({"question": question, **reply_to(question)})
         st.rerun()
 
 
-st.navigation([st.Page(sales_page, title="Sales", default=True),
-               st.Page(churn_page, title="Churn"),
-               st.Page(reviews_page, title="Reviews"),
-               st.Page(chat_page, title="Ask the reviews")]).run()
+# Two groups in the side menu, because the two shops are different businesses.
+st.navigation({
+    "Gift shop": [st.Page(sales_page, title="Sales", icon=":material/bar_chart:", default=True),
+                  st.Page(churn_page, title="Churn", icon=":material/group:")],
+    "Clothing shop": [st.Page(reviews_page, title="Reviews", icon=":material/reviews:"),
+                      st.Page(chat_page, title="Ask the reviews", icon=":material/forum:")],
+}).run()

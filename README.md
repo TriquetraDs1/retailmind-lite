@@ -57,6 +57,7 @@ python -m pytest             # the tests
 7. `src/llm.py`, `src/summarise.py`, `src/extract.py`: using an LLM
 8. `src/search.py`, `src/chatbot.py`, `src/evaluate.py`: the chatbot
 9. `api.py`, `mcp_server.py`, `Dockerfile`: other ways in
+10. `.streamlit/config.toml`, `PRODUCT.md`: the look, and who it is for
 
 Start with `HOW_IT_WORKS.md`, twelve short lessons on this code. `ROADMAP.md` shows what comes next, and
 `DEPLOY.md` has the steps to go online, and `DEMO.md` is a script for the demo video.
