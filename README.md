@@ -1,5 +1,7 @@
 # RetailMind Lite
 
+**[Open the live app](https://triquetrads1-retailmind-lite-app-sqgqn5.streamlit.app)**
+
 A sales dashboard and customer churn predictor built on two years of real orders from a UK online gift shop.
 It also reads clothing reviews: a model spots unhappy customers, and a chatbot answers questions and shows its sources.
 

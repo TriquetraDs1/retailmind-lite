@@ -18,7 +18,7 @@ Then you explain it back. We start the next stage only after you say yes.
 | API | Done and tested | |
 | MCP server | Done and tested | Connect it to an AI app |
 | Docker (optional) | File written, not tried | Docker Desktop fails to open on this laptop |
-| App online | Files ready, not online | Follow `DEPLOY.md` with your own accounts |
+| App online | [Live](https://triquetrads1-retailmind-lite-app-sqgqn5.streamlit.app) | Add the Groq key in Streamlit's Secrets |
 | Learn all 12 lessons | In progress | Explain each file back |
 | Report, demo, submit | Demo script written | Record it, submit by 15 January |
 
@@ -38,4 +38,4 @@ Not included: computer vision, because the project has no images. It would be be
 ## What you need to prepare
 
 - **A Groq key** (done). For the online app, type it into the host's secrets page yourself.
-- **A GitHub account,** before 10 January, to share the code and put the app online.
+- **A GitHub account** (done). The code is at https://github.com/TriquetraDs1/retailmind-lite
