@@ -22,5 +22,5 @@ Open one source in the chatbot part, so people can see where the answer came fro
 2. **Why did the transformer lose?** It learned from movie reviews, so it read "size down" as a complaint.
 3. **What is data leakage?** Using information the model would not have in real life. Churn features stop at the cutoff date.
 4. **How do you stop the chatbot inventing answers?** It sees only the reviews, must cite them, and code checks the numbers.
-   It can still misread a review: 2 of 13 answers had a small slip when they were checked.
+   It can still misread a review: 4 of 14 answers had a slip when they were checked.
 5. **What would you improve?** Test churn on other seasons, and train a transformer on clothing reviews.

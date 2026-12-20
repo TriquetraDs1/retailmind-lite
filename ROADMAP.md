@@ -18,13 +18,13 @@ Then you explain it back. We start the next stage only after you say yes.
 | API | Done and tested | |
 | MCP server | Done and tested | Connect it to an AI app |
 | Docker (optional) | File written, not tried | Docker Desktop fails to open on this laptop |
-| App online | [Live](https://triquetrads1-retailmind-lite-app-sqgqn5.streamlit.app) | Add the Groq key in Streamlit's Secrets |
+| App online | [Live](https://triquetrads1-retailmind-lite-app-sqgqn5.streamlit.app) | |
 | Learn all 12 lessons | In progress | Explain each file back |
 | Report, demo, submit | Demo script written | Record it, submit by 15 January |
 
 ## Part B: After submission, one at a time
 
-Each one is added to this same project, so there is always something real to run.
+These can be added here or used in your next project, which you will build yourself with Claude as a guide.
 
 1. **An agent with LangGraph.** It picks the right tool for a question: sales database, churn list or review search.
    This is a real use for an agent, because the steps depend on the question.

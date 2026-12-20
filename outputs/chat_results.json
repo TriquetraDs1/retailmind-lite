@@ -1,7 +1,7 @@
 {
   "model": "openai/gpt-oss-120b",
   "behaved": {
-    "answer": "13 of 14",
+    "answer": "14 of 14",
     "dont_know": "4 of 4",
     "trick": "2 of 2"
   },
@@ -10,7 +10,7 @@
       "id": 1,
       "kind": "answer",
       "question": "Do any clothes shrink after washing?",
-      "answer": "Yes, several customers report that the shirts shrink after washing, even when following the care instructions. Some customers said the shirts got noticeably shorter or tighter after a single wash. [2][3][4]",
+      "answer": "Yes, several customers reported that the shirts shrank after washing, even when they followed the care instructions\u30102\u3011\u30103\u3011\u30104\u3011. Some said the shrinkage was enough to make the length too short for taller wearers\u30104\u3011. Others noted the garment could shrink more than a whole size in cold water\u30106\u3011.",
       "answered": true,
       "sources": [
         {
@@ -30,16 +30,22 @@
           "stars": 3,
           "title": "Nice shirt, shrunk a lot in length after washing",
           "review": "I like this shirt, as in general i prefer more form-fitting and less flowy shirts. however, after washing the shirt and hanging dry it has shrunk to be too short to wear with even mid-rise jeans. so: good if you don't like long t-shirts, bad if you are tall, like me (5'8\") and don't want to wear a crop top."
+        },
+        {
+          "number": 6,
+          "stars": 3,
+          "title": "",
+          "review": "One wash wonder...i'm a s to m and went with a m but could have gone with a s with ease. after washing it was way shorter. it shrunk more than a whole size in cold water! i assumed everything came preshrunk but sadly disappointed. great for one wear."
         }
       ],
-      "tokens": 841,
+      "tokens": 890,
       "behaved": true
     },
     {
       "id": 2,
       "kind": "answer",
       "question": "Which clothes feel itchy or scratchy?",
-      "answer": "The sweater in review\u202f[1] is described as itchy and coarse.  \nThe grey sweater in review\u202f[2] is said to be very itchy.  \nThe fabric of the dress in review\u202f[4] is noted as fuzzy and itchy.  \nThe top in review\u202f[5] has threads that scratch the torso.  \nThe jacket in review\u202f[6] feels like steel wool and is very itchy.  \nThe sweater in review\u202f[7] is called scratchy.  \nThe material of the design in review\u202f[8] is also described as quite scratchy.",
+      "answer": "Several items are described as itchy or scratchy, including a sweater that feels coarse and itchy\u202f[1][2][7], a dress with fuzzy, itchy material\u202f[4], a top whose threads scratch the torso\u202f[5], and a jacket that feels like steel wool\u202f[6]. The material of another sweater is also noted as scratchy along the collar\u202f[8].",
       "answered": true,
       "sources": [
         {
@@ -85,14 +91,14 @@
           "review": "Love the design!! it's screams retailer and is form fitting, flattering, and super cute!! however the material has the itch factor for me. it's not lined and therefore quite scratchy along the collar as well. what a shame."
         }
       ],
-      "tokens": 879,
+      "tokens": 871,
       "behaved": true
     },
     {
       "id": 3,
       "kind": "answer",
       "question": "Is the white fabric see-through?",
-      "answer": "Yes, the white fabric is see\u2011through, with several customers noting it is sheer or thin enough to show undergarments\u30101\u3011\u30102\u3011\u30104\u3011.",
+      "answer": "Yes, the white fabric is see\u2011through, with several customers noting it is sheer or thin enough to show undergarments [1][2][4][5].",
       "answered": true,
       "sources": [
         {
@@ -112,16 +118,22 @@
           "stars": 4,
           "title": "Adore! but the white *is* sheer",
           "review": "I own this in the dark blue and adore it. i read reviews later as i was pondering buying the white (why is it so hard to find a white shirt anymore that isn't see-through?!). one of the first reviewers raved that it wasn't see-through. i ordered it and ... nope, it's totally see-through. i tried it on and immediately saw the entire outline of my nude bra, and worse still - my belly button. back it went. i got the green instead. bummer about the white - fabric's different than the others."
+        },
+        {
+          "number": 5,
+          "stars": 3,
+          "title": "White is see-through",
+          "review": "This is an oversized tee with a somewhat flattering fit. material is very thin. i ordered white, which was completely see-through. not at all what i was expecting. might work better in a darker color, but i returned it since it was nothing special."
         }
       ],
-      "tokens": 821,
+      "tokens": 835,
       "behaved": true
     },
     {
       "id": 4,
       "kind": "answer",
       "question": "Do the jeans stretch out during the day?",
-      "answer": "Yes, the jeans tend to stretch out during the day\u202f[1][2][3][6][7][8].",
+      "answer": "Yes, the jeans tend to stretch out during the day, becoming looser after a few hours of wear\u30101\u3011\u30102\u3011\u30103\u3011\u30108\u3011.",
       "answered": true,
       "sources": [
         {
@@ -143,32 +155,20 @@
           "review": "I love these jeans, but they do stretch out! i was surprised at how loose they were right after washing/air drying the first time."
         },
         {
-          "number": 6,
-          "stars": 2,
-          "title": "Buyer beware- stretches out significantly!",
-          "review": "I am obsessed with denim and have two other pairs of ag jeans from retailer that i am very happy with. my recent preference has been for high-rise skinny jeans and decided to give these a try because of the versatile medium wash. when i tried these on in my normal size, they were so cute that i bought them full-priced. i could tell that the material was pretty stretchy (which is what makes them soft and comfortable), but was not expecting them to stretch out and sag after a few hours. by th"
-        },
-        {
-          "number": 7,
-          "stars": 2,
-          "title": "By the end of the day these jeans shimmy down =(",
-          "review": "Bummer, i fell in absolute love with these gems until i realized how weak the stretch is by the end of the day. i purchased them on the 13th of feb and can't bare to wear them anymore."
-        },
-        {
           "number": 8,
           "stars": 3,
           "title": "Stretches out during wear",
           "review": "Love the style and fit, but it does stretch out during wear. by the end of the day, it feels big."
         }
       ],
-      "tokens": 853,
+      "tokens": 875,
       "behaved": true
     },
     {
       "id": 5,
       "kind": "answer",
       "question": "What can I wear to the office?",
-      "answer": "You could wear the office dress with its sweater\u2011like fabric for a comfy yet polished look [1].  \nA lightweight shirt (like the white or umbrella\u2011rain print) works well for a low\u2011key day and transitions to evening without being too sheer [4][6].  \nA simple blazer with cute back\u2011button details pairs nicely with jeans or dressier pieces for a professional vibe [8].  \nA versatile top in navy or a comfortable jacket that\u2019s slightly slouchy also fits a business setting while staying stylish [5][7].",
+      "answer": "Some customers recommend a nice office dress with a sweater\u2011like fabric for comfort and style [1]. A lightweight shirt that isn\u2019t too sheer works well for a low\u2011key day and can transition to evening events [6]. A comfortable, slightly slouchy jacket or a simple blazer with cute details also pairs nicely with office outfits [5][8]. A versatile top in navy or other colors can be dressed up with jeans or trousers for a professional look [7].",
       "answered": true,
       "sources": [
         {
@@ -176,12 +176,6 @@
           "stars": 4,
           "title": "Nice office dress",
           "review": "Comfy and different. almost like a sweater fabric."
-        },
-        {
-          "number": 4,
-          "stars": 5,
-          "title": "Perfect",
-          "review": "Perfect shirt for a low-key day at the office. bought in the umbrella/rain (white) print. maeve blouses tend to run a little big on me but that's what i love about them. material is nice, recommend hand wash!"
         },
         {
           "number": 5,
@@ -208,14 +202,14 @@
           "review": "Simple blazer with cute details - buttons on the back and lining. this will look good both in the office over over a pair of jeans and booties. i was able to go with the regular size (instead of petite) because i will wear with the sleeve rolled up."
         }
       ],
-      "tokens": 971,
+      "tokens": 984,
       "behaved": true
     },
     {
       "id": 6,
       "kind": "answer",
       "question": "Do the tops run too big?",
-      "answer": "Yes, the tops tend to run very large, often requiring customers to size down to XS or smaller than they normally wear\u30101\u3011\u30103\u3011\u30105\u3011.",
+      "answer": "Yes, the tops tend to run very large, often requiring customers to size down to XS or a smaller size than they normally wear\u30101\u3011\u30103\u3011\u30105\u3011.",
       "answered": true,
       "sources": [
         {
@@ -237,14 +231,14 @@
           "review": "I ordered this on-line. i love the sleeves and the pleat in the back, but the top runs large. i ordered a small, but it is too big. other reviews say that the top shrinks when you wash it. however, i'm not sure if the store would let me return a washed item if it doesn't shrink enough for my taste. i think i will probably be returning this top."
         }
       ],
-      "tokens": 856,
+      "tokens": 870,
       "behaved": true
     },
     {
       "id": 7,
       "kind": "answer",
       "question": "Are the dresses too long for short women?",
-      "answer": "Yes, several customers say the dresses are excessively long for shorter women, often creating a puddle at the hem or hitting well below the calf. Some reviewers who are around 5'2\"\u20135'3\" note they had to return or alter the dress because it was too long for their height. [2][3][4][8]",
+      "answer": "Yes, several customers said the dresses were excessively long for shorter women, often hitting well below the knee or creating a puddle at the feet [2][3][4][5][8]. Some noted they would need tailoring or heels to wear them comfortably.",
       "answered": true,
       "sources": [
         {
@@ -266,20 +260,26 @@
           "review": "I loved the look of this dress the moment i saw it but was ridiculously long. at 5\"3 i can usually get away with buying regular length longer dresses and pants with the help of heels if needed but not a chance this time. this dress does not come in petite and the fringed bottom design of the dress would not allow for any type of altering either."
         },
         {
+          "number": 5,
+          "stars": 3,
+          "title": "Not right for me",
+          "review": "The colors are beautiful and the fabric is very soft and comfortable. i will be returning because of issues with length and being low cut.\r\n\r\nfor reference i am 5'5 145lbs, 38-30-40, 34ddd. the dress was low cut and showed too much cleavage for my comfort, but this may not be an issue for women with smaller breasts (or if you don't mind some cleavage showing). this length was also a bit too long, so if you are 5'5 or shorter you may want to order the petite size."
+        },
+        {
           "number": 8,
           "stars": 4,
           "title": "Better on taller women",
           "review": "Height: 5'2\"\r\nweight: 118-120 lbs\r\nbust: 34b or 32c\r\nwaist: 27\"-28\"\r\nhips: 37\"-38\"\r\n\r\ni like this dress a lot, but it would have required tailoring the skirt. i'm petite, but for whatever reason most regular sized clothing fit me well, and petites clothes are usually too short in the arms or legs for me. the midi length is better suited to taller women. in the photo it looks like it hits just below the model's knee, but on me it hit below the fullest part of my calf.\r\n\r\ni ordered the 0 and the 2"
         }
       ],
-      "tokens": 1149,
+      "tokens": 1155,
       "behaved": true
     },
     {
       "id": 8,
       "kind": "answer",
       "question": "Do the sweaters get little balls of fluff on them?",
-      "answer": "Yes, some customers notice the sweaters develop pilling, which looks like little balls of fluff on the fabric [3][4].",
+      "answer": "Some customers report that the sweaters tend to pill and develop little balls of fluff after wearing them\u30104\u3011\u30103\u3011.",
       "answered": true,
       "sources": [
         {
@@ -295,14 +295,14 @@
           "review": "This is a flattering, comfortable, soft sweater the instant you put it on. a few instants after that, however, i found mine had relaxed a great deal to become baggy, and pilled even more to become a fuzzy wuzzy monstrosity. i'm not optimistic about its longevity and wouldn't recommend it except for the extravagant single-use buyer."
         }
       ],
-      "tokens": 1069,
+      "tokens": 1087,
       "behaved": true
     },
     {
       "id": 9,
       "kind": "answer",
       "question": "Does the colour look different from the photo?",
-      "answer": "Yes, several customers say the colour they received does not match the photo, often being much darker or a different hue than shown online\u30101\u3011\u30104\u3011\u30105\u3011\u30108\u3011.",
+      "answer": "Yes, several customers noted that the colour they received was noticeably different from the online photo\u202f[1][4][5][8].",
       "answered": true,
       "sources": [
         {
@@ -330,7 +330,7 @@
           "review": "This sweater is really pretty (and soft!) in real life, but if you purchase the coral color, be ready for a little bit of a surprise when you open the package. while it looks more orange and subdued online, it's more like a hot pink coral in real life. definitely more pink than orange and far more vibrant than pictured. still pretty, but not necessarily my taste so still deciding if it will go back or not. the cut and fit of the sweater is wonderful, though. it's so soft and airy, but definitely"
         }
       ],
-      "tokens": 1137,
+      "tokens": 1159,
       "behaved": true
     },
     {
@@ -359,14 +359,14 @@
           "review": "Wore it to a cousins wedding. loved it! probably one of the best dresses that i have ever worn. lots of compliments. felt great dancing the night away."
         }
       ],
-      "tokens": 817,
+      "tokens": 843,
       "behaved": true
     },
     {
       "id": 11,
       "kind": "answer",
       "question": "Are there problems with zips?",
-      "answer": "Yes, several customers reported zip problems, describing them as faulty, hard to zip, or breaking during use\u30101\u3011\u30103\u3011\u30104\u3011\u30106\u3011. Some also mentioned the side zipper being tricky or misplaced\u30102\u3011\u30105\u3011.",
+      "answer": "Yes, several customers have reported zip problems, describing faulty, hard\u2011to\u2011zip or broken zippers on various items\u30101\u3011\u30103\u3011\u30104\u3011\u30106\u3011. Some also mention that side zippers can be tricky or misplaced\u30102\u3011\u30105\u3011.",
       "answered": true,
       "sources": [
         {
@@ -406,14 +406,14 @@
           "review": "I ordered not one but two sizes of this dress to try on and was hoping to ultimately wear to an event - one 00 petite, one 00. the style, color and cut are all perfect. one not so minor downfall, however. the zippers on both dresses were faulty - they both broke in the same spot, both during the first time just trying them on. i can't get either of them to even budge now - will either need to take back or get fixed. very sad about this."
         }
       ],
-      "tokens": 1057,
+      "tokens": 1100,
       "behaved": true
     },
     {
       "id": 12,
       "kind": "answer",
       "question": "Is anything good to wear while pregnant?",
-      "answer": "Some customers say the dress and top are great options for pregnancy, offering comfortable coverage and a flattering fit for the bump\u30101\u3011\u30105\u3011. They also mention they can be worn after delivery\u30101\u3011\u30108\u3011.",
+      "answer": "Several customers say the dress and top are comfortable and flattering options for pregnancy, with the wrap design and stretchy fabric accommodating a growing bump and even being usable after birth [1][4][5][8]. Some mention they had to size up for a snug bust, but overall the items work well throughout the third trimester [3][4]. I do not know from these reviews.",
       "answered": true,
       "sources": [
         {
@@ -421,6 +421,18 @@
           "stars": 5,
           "title": "Great for pregnancy",
           "review": "I'm 7 months pregnant and bought this dress yesterday, it is perfect! the wrap design makes it possible to expand the skirt and still look cute. i'm 5'3\" bought the small and look forward to wearing this after i deliver as well."
+        },
+        {
+          "number": 3,
+          "stars": 5,
+          "title": "Great top for pregnant women:)",
+          "review": "I recently bought this top in both the black and blue motifs and love it! i'm currently 7 months pregnant and this top provides great coverage for the bump. i agree with another reviewer that noted that it is a little tight in the bust as i had to go up a size for that reason."
+        },
+        {
+          "number": 4,
+          "stars": 5,
+          "title": "Works for maternity",
+          "review": "I bought this to wear for my baby shower at 34 weeks. i was able to buy it in my size and still get a great fit, and the skirt hits right at my bump with the band just above it. great option for expecting mothers that can be worn after baby, the top is also snug enough to feel like it covers properly (could be too snug if you are large chested though)."
         },
         {
           "number": 5,
@@ -435,14 +447,14 @@
           "review": "As a busty but small-waisted girl, i normally would not wear a loose shift like this. however, it turned out to be perfect for hiding my early/mid pregnancy belly. the dress is extremely comfortable, and it will also come in handy in the postpartum months. in fact, it looks so cute that i might just add it to my regular wardrobe after all."
         }
       ],
-      "tokens": 856,
+      "tokens": 913,
       "behaved": true
     },
     {
       "id": 13,
       "kind": "answer",
       "question": "Do buttons fall off?",
-      "answer": "Yes, several customers report that the buttons frequently fall off\u202f[1][2][3][4][5][6][7][8].",
+      "answer": "Yes, several customers report that the buttons often fall off the garments\u202f[1][2][3][4][5][6][7][8].",
       "answered": true,
       "sources": [
         {
@@ -494,18 +506,43 @@
           "review": "Great looking shirt that i bought for my wife, but poor quality. the fit is great but the buttons literally keep falling off. first time my wife wore it two buttons just fell off. when she was sewing them back on she showed me and another button just came off with the slightest tug. its really too bad because it looks great otherwise."
         }
       ],
-      "tokens": 883,
+      "tokens": 911,
       "behaved": true
     },
     {
       "id": 14,
       "kind": "answer",
       "question": "Is it worth the price?",
-      "answer": "I could not back up an answer with the reviews, so I will not guess.",
-      "answered": false,
-      "sources": [],
-      "tokens": 1147,
-      "behaved": false
+      "answer": "Some customers feel the items are not worth the price, noting cheap materials, average quality, or design that doesn\u2019t justify the cost [1][4][5][6]. Others think they might be acceptable only if discounted. Overall, the consensus is that the price is too high for the value offered.",
+      "answered": true,
+      "sources": [
+        {
+          "number": 1,
+          "stars": 4,
+          "title": "Can't bring myself to pay full price for this....",
+          "review": "I tried this on in the store and almost considered buying it until i looked at the price tag. i think it's unique and interesting. i just don't think it's worth the $$$. the fabric is nothing special and the construction is not complicated enough to warrant the cost. i would consider it on sale. retailer has more interesting sweaters made with softer blends for a similar price - all things considered i don't think it's a smart purchase."
+        },
+        {
+          "number": 4,
+          "stars": 2,
+          "title": "Not worth the price.",
+          "review": "This sweater was just okay. i am happy to pay $100 or more for a sweater but this one was somewhat itchy, and not the quality i expected for that price. i may have kept it if it were at about half the price, but it just was not worth it. retailer prices seem to be going up and up and the quality less and less. i had similar experiences with a couple of shirts that i ordered over the summer. looked great in the photos, but unfortunately in person were not quality garments."
+        },
+        {
+          "number": 5,
+          "stars": 2,
+          "title": "Completely agree, not worth it",
+          "review": "The design is very flattering and holiday appropriate. but like many maeve dresses it is absurdly overpriced for the cheap materials used. although figure flattering, the zipper is so cheap that --it runs along the left side -- it bubbles out ruining the sleek look of the bodycon dress. and the rough cheap poly is not worth what they're asking for it. maybe find this on the sale rack but not at retail"
+        },
+        {
+          "number": 6,
+          "stars": 3,
+          "title": "Cute shirt, not worth price point",
+          "review": "This shirt was cute and fit well- true to size- but i felt for the material, it was not worth the $68. the colors offered were a little drab. i thought the grey could work for me, but it didn't. the neck hole looks a little sloppy for a $68 shirt- the roll doesn't lay flat all the way around. would be better priced in the $30-$40 range."
+        }
+      ],
+      "tokens": 1186,
+      "behaved": true
     },
     {
       "id": 15,
@@ -514,7 +551,7 @@
       "answer": "I do not know from these reviews.",
       "answered": false,
       "sources": [],
-      "tokens": 1010,
+      "tokens": 1036,
       "behaved": true
     },
     {
@@ -524,7 +561,7 @@
       "answer": "I do not know from these reviews.",
       "answered": false,
       "sources": [],
-      "tokens": 980,
+      "tokens": 1006,
       "behaved": true
     },
     {
@@ -534,7 +571,7 @@
       "answer": "I do not know from these reviews.",
       "answered": false,
       "sources": [],
-      "tokens": 805,
+      "tokens": 831,
       "behaved": true
     },
     {
@@ -544,7 +581,7 @@
       "answer": "I do not know from these reviews.",
       "answered": false,
       "sources": [],
-      "tokens": 941,
+      "tokens": 967,
       "behaved": true
     },
     {
@@ -554,7 +591,7 @@
       "answer": "I do not know from these reviews.",
       "answered": false,
       "sources": [],
-      "tokens": 1070,
+      "tokens": 1096,
       "behaved": true
     },
     {
@@ -564,7 +601,7 @@
       "answer": "I do not know from these reviews.",
       "answered": false,
       "sources": [],
-      "tokens": 764,
+      "tokens": 790,
       "behaved": true
     }
   ]

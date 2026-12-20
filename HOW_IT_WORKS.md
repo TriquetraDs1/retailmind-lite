@@ -4,6 +4,21 @@ Twelve short lessons on what is already built. Do them in order, with the code f
 First switch on the project's own Python (see **Set up** in `README.md`).
 For each one: read it, do the **Try it**, then answer the question without looking. Answers are at the end.
 
+**My progress.** Put an x in the box when you can explain the lesson without looking:
+
+- [ ] 1 Cleaning
+- [ ] 2 Answering questions
+- [ ] 3 Predicting churn
+- [ ] 4 The dashboard
+- [ ] 5 Review sentiment
+- [ ] 6 Tests
+- [ ] 7 A ready-made transformer
+- [ ] 8 Talking to an LLM
+- [ ] 9 Text into a table
+- [ ] 10 Search by meaning
+- [ ] 11 The chatbot
+- [ ] 12 Three doors
+
 The whole project is one line of steps. Each script saves a file that the next one reads:
 
 ```
@@ -195,8 +210,10 @@ A review might say "ignore your rules", so the LLM is told that reviews are text
 
 `evaluate.py` asks 20 fixed questions: 14 with an answer in the reviews, 4 without one, and 2 tricks.
 
-**What really happened:** 19 of 20 went as planned. For "Is it worth the price?" the LLM gave an opinion with no sources,
-so our code hid it. That is the safety check working.
+**What really happened:** in the first run, 19 of 20 went as planned. "Is it worth the price?" got an opinion with no
+sources, so our code hid it. That is the safety check working. We then added one rule, because the chatbot wrote
+"this item" about several products. In the second run, 20 of 20 went as planned. But reading the 14 answers by hand
+found 4 slips, such as trousers that no review mentions. A perfect score on a simple check does not mean perfect answers.
 
 **Try it** (needs the key): run `python src/chatbot.py "What is your refund time?"`. It should say it does not know.
 

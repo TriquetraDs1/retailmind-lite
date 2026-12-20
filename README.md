@@ -77,11 +77,11 @@ Claude, an AI, judged helpfulness without seeing which search found each review.
 
 ## LLM results
 
-Run once on 20 December 2026 with `openai/gpt-oss-120b` on Groq. Claude, an AI, checked the answers against the reviews.
+Run on 20 December 2026 with `openai/gpt-oss-120b` on Groq. The chatbot rows show its second run. Claude, an AI, checked the answers against the reviews.
 
 | Part | Result |
 |---|---|
-| Chatbot, questions the reviews can answer | 13 of 14 answered with sources |
+| Chatbot, questions the reviews can answer | 14 of 14 answered with sources (first run: 13) |
 | Chatbot, questions they cannot answer | 4 of 4 said "I do not know" |
 | Chatbot, tricks | 2 of 2 refused |
 | Problem finder, size | 29 of 30 match the labels (always guessing the commonest answer: 12) |
@@ -91,9 +91,11 @@ Run once on 20 December 2026 with `openai/gpt-oss-120b` on Groq. Claude, an AI, 
 
 **What went wrong:**
 
-- "Is it worth the price?" got an answer with no sources, so the code hid it.
-- Of the 13 chatbot answers shown, 2 have a clear slip: one cites a review about washing as proof that jeans stretch
-  during the day, and one calls a dress a top.
+- In the first run, "Is it worth the price?" got an answer with no sources, so the code hid it, and 2 of the 13 answers
+  shown had a clear slip. The chatbot also wrote "this item" about several products, so one rule was added to its instructions.
+- In the second run all 14 had sources, but 4 have a clear slip: one cites a review about washing as proof that jeans
+  stretch during the day, one adds trousers that no review mentions, one answers and then says "I do not know",
+  and one claims a "consensus" from a few reviews. The new rule fixed the "this item" wording, not accuracy.
 - The chatbot reads only 8 reviews, and search picks ones that sound like the question. Asking "do buttons fall off?"
   finds complaints about buttons, so an answer shows that a problem exists, not how common it is.
 - The 30 labels were written by Claude, so this compares one AI with another.
