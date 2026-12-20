@@ -27,7 +27,7 @@ On GitHub, create an empty repository called `retailmind-lite`, and run the two 
 
 1. Open [share.streamlit.io](https://share.streamlit.io), sign in with GitHub and choose **Create app**.
 2. Pick your repository and set the main file to `app.py`.
-3. Open **Advanced settings** and choose Python **3.12**.
+3. Open **Advanced settings** and choose Python **3.12**. Versions 3.13 and 3.14 also work, but not others.
 4. In **Secrets**, type this line yourself, with your key between the quotes:
    `GROQ_API_KEY = "your key"`
 5. Choose **Deploy**. The first start takes several minutes, because it installs the libraries.
