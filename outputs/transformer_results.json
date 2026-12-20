@@ -1,0 +1,63 @@
+{
+  "transformer": "distilbert-base-uncased-finetuned-sst-2-english",
+  "test": 3963,
+  "test_negative": 474,
+  "models": [
+    {
+      "model": "Our model (TF-IDF)",
+      "accuracy": 0.9505425182942215,
+      "balanced_accuracy": 0.8944304160272247,
+      "precision": 0.778,
+      "recall": 0.820675105485232,
+      "f1": 0.7987679671457906,
+      "average_precision": 0.8679695036671857,
+      "f1_95": [
+        0.7717259764598927,
+        0.8259549280945275
+      ],
+      "caught": 389,
+      "false_alarms": 111
+    },
+    {
+      "model": "DistilBERT (ready-made)",
+      "accuracy": 0.8814029775422659,
+      "balanced_accuracy": 0.8560756954043631,
+      "precision": 0.5025773195876289,
+      "recall": 0.8227848101265823,
+      "f1": 0.624,
+      "average_precision": 0.7175500823140218,
+      "f1_95": [
+        0.5940951167880593,
+        0.6550602546994554
+      ],
+      "caught": 390,
+      "false_alarms": 386
+    }
+  ],
+  "f1_gap_95": [
+    -0.20473729559570591,
+    -0.14416065959748295
+  ],
+  "tricky_sentences": [
+    {
+      "sentence": "Not bad at all",
+      "ours": 0.9973177472534155,
+      "transformer": 0.0008814880857244134
+    },
+    {
+      "sentence": "I wanted to love it, but it looked awful on me",
+      "ours": 0.9992212980706764,
+      "transformer": 0.994521975517273
+    },
+    {
+      "sentence": "The colour is great but it shrank in the wash",
+      "ours": 0.544761088896741,
+      "transformer": 0.9964704513549805
+    },
+    {
+      "sentence": "I have no complaints about this dress",
+      "ours": 0.25578461289546756,
+      "transformer": 0.00784002710133791
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# The secret key must never be shared.
+.env
+.streamlit/secrets.toml
+
+# Links to the course's own folders. These are not ours to share.
+REFERENCE_NOTES.md
+
+# Files anyone can rebuild with the scripts. The "!" lines keep the few files the online app needs.
+data/raw/
+data/processed/*
+!data/processed/sales.parquet
+!data/processed/customer_risk.parquet
+!data/processed/reviews.parquet
+!data/processed/reviews.faiss
+
+__pycache__/
+.pytest_cache/
+.venv/

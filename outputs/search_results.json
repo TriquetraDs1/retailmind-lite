@@ -1,0 +1,64 @@
+{
+  "precision_at_5": {
+    "meaning": 0.8571428571428573,
+    "words": 0.4714285714285715
+  },
+  "per_question": {
+    "1": {
+      "meaning": 1.0,
+      "words": 0.4
+    },
+    "2": {
+      "meaning": 1.0,
+      "words": 1.0
+    },
+    "3": {
+      "meaning": 0.8,
+      "words": 0.4
+    },
+    "4": {
+      "meaning": 0.6,
+      "words": 0.4
+    },
+    "5": {
+      "meaning": 1.0,
+      "words": 1.0
+    },
+    "6": {
+      "meaning": 1.0,
+      "words": 0.4
+    },
+    "7": {
+      "meaning": 1.0,
+      "words": 0.2
+    },
+    "8": {
+      "meaning": 0.4,
+      "words": 0.4
+    },
+    "9": {
+      "meaning": 1.0,
+      "words": 0.4
+    },
+    "10": {
+      "meaning": 0.4,
+      "words": 0.8
+    },
+    "11": {
+      "meaning": 0.8,
+      "words": 0.0
+    },
+    "12": {
+      "meaning": 1.0,
+      "words": 0.2
+    },
+    "13": {
+      "meaning": 1.0,
+      "words": 0.0
+    },
+    "14": {
+      "meaning": 1.0,
+      "words": 1.0
+    }
+  }
+}

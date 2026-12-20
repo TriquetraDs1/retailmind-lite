@@ -1,0 +1,1102 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "reviews": 120,
+  "labelled": 30,
+  "size_agreement": 0.9666666666666667,
+  "fabric_agreement": 0.9666666666666667,
+  "proof_found_in_review": 0.9074074074074074,
+  "size_counts": {
+    "not mentioned": 65,
+    "true to size": 32,
+    "runs large": 16,
+    "runs small": 7
+  },
+  "problem_counts": {
+    "fit": 31,
+    "fabric": 22,
+    "quality": 8,
+    "colour": 5
+  },
+  "facts": [
+    {
+      "row": 14460,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7183,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "Way too scratchy!",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 826,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 4039,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "odd length of the sleeves",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 15334,
+      "size": "true to size",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "fabric is scratchy",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 10284,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 6012,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 9077,
+      "size": "true to size",
+      "problems": [
+        "fit"
+      ],
+      "proof": "a little tight in the waist",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 10482,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 20173,
+      "size": "runs large",
+      "problems": [
+        "fit",
+        "fabric"
+      ],
+      "proof": "runs absolutely huge",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 12584,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "sleeves run long",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 14744,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 11232,
+      "size": "not mentioned",
+      "problems": [
+        "colour"
+      ],
+      "proof": "print doesn't necessarily works for everybody",
+      "proof_ok": true,
+      "stars": 1
+    },
+    {
+      "row": 15704,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 17079,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 20747,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7462,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "lacks softness",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 6985,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 5447,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 10832,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "it's a bit sheer",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 13224,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "it's too large on top",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 1195,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "the shirt very roomy",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 15401,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 6606,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "almost too large in the body of the top",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 20274,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 10630,
+      "size": "runs small",
+      "problems": [
+        "fit",
+        "quality",
+        "fabric"
+      ],
+      "proof": "the small fit well in the body area but felt a little small in my upper arms",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 17276,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7982,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 13657,
+      "size": "runs large",
+      "problems": [
+        "fit",
+        "quality"
+      ],
+      "proof": "The buttons on the back are very tedious",
+      "proof_ok": true,
+      "stars": 1
+    },
+    {
+      "row": 3325,
+      "size": "runs large",
+      "problems": [
+        "fit",
+        "fabric"
+      ],
+      "proof": "it was huge on me",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 14050,
+      "size": "true to size",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "see through without the attached slip",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7525,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 19270,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 22517,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "was a no for me",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 21123,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "fabric is kind of weird - overly warm and pulls up",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 12824,
+      "size": "not mentioned",
+      "problems": [
+        "fabric",
+        "quality"
+      ],
+      "proof": "fabric had more stretch ... made them feel low quality",
+      "proof_ok": false,
+      "stars": 4
+    },
+    {
+      "row": 12801,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 14360,
+      "size": "true to size",
+      "problems": [
+        "quality"
+      ],
+      "proof": "threads unraveling everywhere",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 3779,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 8434,
+      "size": "runs small",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 259,
+      "size": "not mentioned",
+      "problems": [
+        "quality"
+      ],
+      "proof": "ruffled stitching around the middle",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 696,
+      "size": "runs large",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "very heavy",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 22169,
+      "size": "not mentioned",
+      "problems": [
+        "colour"
+      ],
+      "proof": "colors and patters are not quite as pictured",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 3421,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 18636,
+      "size": "runs small",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "more sheer than i expected",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 21879,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 3755,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "fit like a sack",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 4584,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "so long",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 11745,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 17317,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "so much fabric below the bust",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 447,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 2548,
+      "size": "not mentioned",
+      "problems": [
+        "fabric",
+        "fit"
+      ],
+      "proof": "snags/pullers",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 1248,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 6000,
+      "size": "runs small",
+      "problems": [
+        "fit"
+      ],
+      "proof": "just a little bit too tight in the thigh",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 17957,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "way too short",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 11226,
+      "size": "runs large",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 1
+    },
+    {
+      "row": 17022,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 11460,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 22120,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "was huge",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 13735,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 18326,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 16250,
+      "size": "runs small",
+      "problems": [
+        "fit"
+      ],
+      "proof": "had to go up a size",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 12109,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "fits very loosely",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 2530,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 19321,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 2510,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 14340,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 8054,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 20308,
+      "size": "not mentioned",
+      "problems": [
+        "fit",
+        "quality"
+      ],
+      "proof": "sleeves are very long",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 2268,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7412,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 13653,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "\"it was huge\"",
+      "proof_ok": false,
+      "stars": 3
+    },
+    {
+      "row": 6599,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 6292,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 17171,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 17122,
+      "size": "true to size",
+      "problems": [
+        "colour"
+      ],
+      "proof": "\"white color is completely see through\"",
+      "proof_ok": false,
+      "stars": 3
+    },
+    {
+      "row": 22463,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 3851,
+      "size": "runs large",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "\"bottom is a thin material that can be see through\"",
+      "proof_ok": false,
+      "stars": 5
+    },
+    {
+      "row": 18450,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 19703,
+      "size": "runs small",
+      "problems": [
+        "fit",
+        "fabric"
+      ],
+      "proof": "\"armholes were so big\"; \"dress wrinkles like crazy\"",
+      "proof_ok": false,
+      "stars": 4
+    },
+    {
+      "row": 22260,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 3996,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "tiny bit sheer",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 9965,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 20767,
+      "size": "runs large",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 14862,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 15026,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "pill quickly",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 2520,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 14597,
+      "size": "not mentioned",
+      "problems": [
+        "fabric",
+        "quality"
+      ],
+      "proof": "stiff and itchy",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 18609,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 7284,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 4269,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7118,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 22100,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 19988,
+      "size": "runs large",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 14855,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "sequins on the design. they kept poking my shoulders",
+      "proof_ok": true,
+      "stars": 2
+    },
+    {
+      "row": 14115,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 22419,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 13269,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 8114,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "waist does run alittle large",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 11913,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "fit is way off",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 8579,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 19776,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 12343,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 1217,
+      "size": "not mentioned",
+      "problems": [
+        "colour",
+        "fabric"
+      ],
+      "proof": "it's slightly see-through",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 22549,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 22564,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "the back of the shirt is soft and thin",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 16370,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 3149,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "the body is cut rather large",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 8362,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "wish it had a little more definition to the waist",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7331,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "hung to the back of knees",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 18327,
+      "size": "runs small",
+      "problems": [
+        "fit",
+        "colour"
+      ],
+      "proof": "tight across the chest",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 19808,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 14341,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 13087,
+      "size": "runs large",
+      "problems": [
+        "fit"
+      ],
+      "proof": "no shape on me",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 6542,
+      "size": "not mentioned",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 17639,
+      "size": "not mentioned",
+      "problems": [
+        "fabric"
+      ],
+      "proof": "fabric is a bit questionable",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 8185,
+      "size": "not mentioned",
+      "problems": [
+        "fit"
+      ],
+      "proof": "a lil too billowy in front",
+      "proof_ok": true,
+      "stars": 3
+    },
+    {
+      "row": 1767,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    },
+    {
+      "row": 7821,
+      "size": "not mentioned",
+      "problems": [
+        "quality"
+      ],
+      "proof": "one sleeve began to unravel",
+      "proof_ok": true,
+      "stars": 4
+    },
+    {
+      "row": 15719,
+      "size": "true to size",
+      "problems": [],
+      "proof": "",
+      "proof_ok": true,
+      "stars": 5
+    }
+  ]
+}

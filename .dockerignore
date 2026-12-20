@@ -1,0 +1,9 @@
+# Never pack the secret key or big files the app does not use.
+.env
+.git
+**/__pycache__
+.pytest_cache
+data/raw
+data/processed/raw.parquet
+data/processed/sales_history.parquet
+data/processed/retail.db

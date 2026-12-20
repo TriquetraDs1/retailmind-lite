@@ -1,0 +1,105 @@
+{
+  "reviews": 22634,
+  "mixed_left_out": 2823,
+  "train": 15848,
+  "test": 3963,
+  "test_negative": 474,
+  "negative_share": 0.11960635881907646,
+  "models": [
+    {
+      "model": "Always says positive",
+      "cv_f1": 0.0,
+      "accuracy": 0.8803936411809236,
+      "balanced_accuracy": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "average_precision": 0.11960635881907646,
+      "f1_95": [
+        0.0,
+        0.0
+      ],
+      "settings": {}
+    },
+    {
+      "model": "Logistic regression",
+      "cv_f1": 0.7633640505172681,
+      "accuracy": 0.9515518546555639,
+      "balanced_accuracy": 0.8412225039999129,
+      "precision": 0.873015873015873,
+      "recall": 0.6962025316455697,
+      "f1": 0.7746478873239436,
+      "average_precision": 0.8648078962501075,
+      "f1_95": [
+        0.7427170768590151,
+        0.8036890414238966
+      ],
+      "settings": {
+        "logistic__C": 30,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "model": "Logistic regression, balanced",
+      "cv_f1": 0.8024018715803194,
+      "accuracy": 0.9505425182942215,
+      "balanced_accuracy": 0.8944304160272247,
+      "precision": 0.778,
+      "recall": 0.820675105485232,
+      "f1": 0.7987679671457906,
+      "average_precision": 0.8679695036671857,
+      "f1_95": [
+        0.7717259764598927,
+        0.8259549280945275
+      ],
+      "settings": {
+        "logistic__C": 10,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "best_model": "Logistic regression, balanced",
+  "confusion": {
+    "correct_positives": 3378,
+    "false_alarms": 111,
+    "missed_negatives": 85,
+    "caught_negatives": 389
+  },
+  "three_star_called_negative": 0.5412681544456253,
+  "strongest_words": {
+    "positive": {
+      "love": -11.21,
+      "great": -10.33,
+      "little": -10.06,
+      "comfortable": -9.15,
+      "beautiful": -8.77,
+      "perfect": -7.98,
+      "love this": -7.58,
+      "unique": -7.48,
+      "soft": -7.47,
+      "not too": -7.45,
+      "bit": -7.03,
+      "nice": -6.95
+    },
+    "negative": {
+      "not": 10.53,
+      "disappointed": 10.32,
+      "poor": 9.65,
+      "huge": 9.46,
+      "to love": 9.44,
+      "unflattering": 9.06,
+      "cheap": 8.29,
+      "horrible": 7.36,
+      "disappointing": 7.02,
+      "awful": 6.9,
+      "bad": 6.78,
+      "going back": 6.46
+    }
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "products": [
+    {
+      "product": 1078,
+      "type": "Dresses",
+      "summary": "**Customers like**  \n- Comfortable and flattering fit; many find the dress soft, drapey and easy to move in\u30102\u3011\u30106\u3011\u30107\u3011\u301010\u3011\u301012\u3011\u301014\u3011\u301015\u3011\u301020\u3011\u301021\u3011\u301025\u3011\u301026\u3011\u301027\u3011\u301028\u3011\u301029\u3011  \n- Versatile styling options \u2013 works well with tights, leggings, boots, jackets or on its own for different seasons\u30102\u3011\u30109\u3011\u301012\u3011\u301013\u3011\u301020\u3011\u301021\u3011\u301025\u3011\u301029\u3011  \n- True\u2011to\u2011picture colors and patterns; reviewers say the dress looks as shown online and the hues are accurate\u30102\u3011\u301011\u3011\u301017\u3011\u301023\u3011\u301030\u3011  \n\n**Customers complain about**  \n- Inconsistent sizing and fit; several say the dress runs large, is too roomy or not flattering for certain body shapes\u30101\u3011\u30103\u3011\u30104\u3011\u30105\u3011\u30108\u3011\u301016\u3011\u301019\u3011\u301024\u3011\u301027\u3011  \n- Shoulder and armpit area issues, especially for those with broader shoulders; the top can feel stiff or cut into the armpit region\u30104\u3011\u301016\u3011  \n- Length being too short for taller wearers, requiring leggings or boots to feel appropriate\u30104\u3011\u30109\u3011\u301021\u3011",
+      "problems": [],
+      "tokens": 3336,
+      "average_stars_in_sample": 4.3,
+      "reviews": [
+        {
+          "number": 1,
+          "stars": 4,
+          "text": "Comfortably chic I have a casual oceanside wedding to attend and thought this easy, yet elegant dress would be a good purchase. i initially bought two sizes: 10 and 12. i'm typically a 12 in more structured dresses (i.e., more rigid fabric with zippered entry) but because this dress was flowy and slipped on over the head, i also ordered the 10. i'm 5'5\", broader shoulders, 36d, with smaller hips that are typically one size smaller than my top half. the 12 ended up being comically huge and fit like a tent. the 10"
+        },
+        {
+          "number": 2,
+          "stars": 5,
+          "text": "Perfection! Love this dress! i can't say enough about it. comfortable, stylish, packable! doesn't wrinkle at all. i love it. i bought the neutral and the turquoise. only planned on keeping one but i love it so much i'm keeping both. good dress for fall/winter to wear with flats or tights and boots. can easily be dressed up or worn casual. i am 5'1\" 115 lbs and bought the xs petite. perfect fit. a great price point especially with the 25% off dresses."
+        },
+        {
+          "number": 3,
+          "stars": 3,
+          "text": "The pattern is very cute!  from the front i liked it, but when i turn to the side, you can see just how voluminous it is.  it ended up looking a bit tenty.  if it had just a bit more shape it would be perfect.  in the end, not the most flattering."
+        },
+        {
+          "number": 4,
+          "stars": 3,
+          "text": "At once matronly and sexy? So the dress is interesting. has an asymmetrical wrap look, short, sexy length (i'm 5'3\" and the petite barely covers my assets), and a neckline that implies sexy without actually displaying the girls- it crosses over and stays closed, but looks sexy and plunging. but the shoulders are what make it look matronly. they're wide- from neck out to the outer edge of my shoulder/upper arm. they show no shoulder at all, which is really an odd design when the rest of the dress is sexy-ish. i looked back"
+        },
+        {
+          "number": 5,
+          "stars": 3,
+          "text": "Recommended, but with reservations It broke my heart to have to return this dress -- the fabric is simply gorgeous, very high quality, and i love the contrast between the yoke and the rest of the dress. but it was simply not flattering on me. i am 5-4 with a relatively large bust and an overall medium build. the small size fit me perfectly, but the cut just didn't look good on me. i have other tunic dresses that look great on me with tights and boots. so i am not entirely sure why this dress just didn't work for me. it may be tha"
+        },
+        {
+          "number": 6,
+          "stars": 5,
+          "text": "Fun and flattering I loved this dress on the hanger and loved it more when i tried it on. i am usually an 8, but purchased the 6 in this dress. i preferred the empire waist to be more fitted which the 6 provided. you can decide which look you prefer. both looked good. i just wanted a less baggy look. as one reviewer mentioned, the print is cut different on all of the dresses. i think the colors pictured online are accurate. regarding the snake on the fabric, i have several snakes on my dress, but not on the back a"
+        },
+        {
+          "number": 7,
+          "stars": 5,
+          "text": "Beautiful dress! vibrant colors. fabric has a nice weight and drapes perfectly. 36 dd up top and the girls have plenty of space."
+        },
+        {
+          "number": 8,
+          "stars": 3,
+          "text": "Just a few things off I thought this dress looked really cute and many people gave it great reviews. for me, there were a few key things off for it to work. i thought the material was soft, although not thick as you might expect with a turtleneck style dress. i ordered a small and the top fit ok, the arms were a little tight. then the larger problem was the body, it hides everything which is great but the way it fell and just sort of hung there, it didn't do anything for my figure and was not flattering around the wa"
+        },
+        {
+          "number": 9,
+          "stars": 4,
+          "text": "Great with leggings This dress is too short for me to wear as a dress, at 5'7\" and over 40. however is is great with leggings and boots.\nit drapes nicely not over sized like many dresses this style. the color is more earthy than pictured. it's actually nicer in person than online. and it has a wonderful texture to it. i was drawn to it when i walked in the store they had it on display under s short cropped jacket and boots."
+        },
+        {
+          "number": 10,
+          "stars": 5,
+          "text": "I can wear a jumpsuit?!?! I never would have thought that i could wear a jumpsuit and it actually look good on me, but this is it!!! the fabric is weighted some so it lays very flattering and is very comfortable. the sash can be tied several ways-front, back, or side. i will be traveling in this to the beach and pairing it with an retailer wrap, and then wearing it alone with sandals once we exit the freezing airplanes. a racer back bra works great with this piece and the pockets are an added bonus. it looks like a d"
+        },
+        {
+          "number": 11,
+          "stars": 5,
+          "text": "Just as pictured Love this dress! it's exactly as pictured and the fabric design is so pretty. will look great with a cardigan for fall but also will look nice for summer with the cutout in the back. nice too that it has a detachable slip."
+        },
+        {
+          "number": 12,
+          "stars": 5,
+          "text": "Very comfortable and stylish. can wear with tights, as a dress, or over jeans. cute any way! the material is not super thick, but not too thin."
+        },
+        {
+          "number": 13,
+          "stars": 4,
+          "text": "Babydoll rock and roll This dress is modern yet timeless, cute yet rock and roll if worn with boots. i am 36b, 26 waist, 36 hips, and size regular s fits well. i like regular size because it is longer in the torso (lengthens waist for a belt) and the length is right above the knees, appropriate for work. the bust area fits me perfectly so well-endowed ladies may want up a size. i am into grey now but all colors are gorgeous, love the sheen, colors are true like shown (1 star off for hi price for a simple dress)."
+        },
+        {
+          "number": 14,
+          "stars": 5,
+          "text": "Love this dress! I love this dress! i generally wear size 10 and the medium fits perfect. i'm a curvy lady and this dress fits great. i've received many compliments on it and might even get another pattern because i love it so much!"
+        },
+        {
+          "number": 15,
+          "stars": 4,
+          "text": "Cute dress! Perfect dress for the fall in texas. the velvet is on point for this season. the dress is very roomy on the bottom half...wish it was a little more fitted. but, overall a great dress, got tons of compliments!"
+        },
+        {
+          "number": 16,
+          "stars": 4,
+          "text": "I really loved the pattern and style of this dress! unfortunately, i had to return it because i have broad shoulders and it is a pretty stiff top that cut into the flabby area near my armpits. for most people it's probably perfect! but if you have wide shoulders or any concerns about the armpit flab, this might not be a great choice for you."
+        },
+        {
+          "number": 17,
+          "stars": 4,
+          "text": "Looks exactly like the picture I bought the black version of this dress. looks exactly like the picture and is true to size."
+        },
+        {
+          "number": 18,
+          "stars": 5,
+          "text": "So pretty! Like many of the other reviewers, i thought this ran a little big. i am a 5'5\", 110lb pear and xs was perfect - i also ordered the small to be sure. it is not quite as close to the body as the picture. the color is gorgeous and saturated. it hits me mid thigh in a good way. the fabric is crepe on the outside and silky on the inside and it has a beautiful, high quality drapey-ness. it is unlined but not see through. it arrived wrinkled and sad, but a warm dry iron really brought out how gorgeous"
+        },
+        {
+          "number": 19,
+          "stars": 2,
+          "text": "Pretty dress, poor fit I really wanted to love this dress, but it just didn't fit in anyway. i ordered an xs petite, and it was very large. the lacing in the back is completely useless, and that's what i liked about the dress. i was thinking it would be unlaced more at the top (because of chest) and then lace more tightly near the waist. it was completely closed off and the dress was still very loose and unflattering. beautiful fabric, great color combo, bad fit."
+        },
+        {
+          "number": 20,
+          "stars": 5,
+          "text": "Love love love Beautiful and very versatile dress. extremely forgiving for post baby bodies, while stylish and classy."
+        },
+        {
+          "number": 21,
+          "stars": 5,
+          "text": "Fun and flattering! I got the dress with the boat pattern- such a fun dress and very flattering. it is definitely a coral, but i am able to wear this with my fair skin and will probably look better with some color as spring/summer finally arrive. i am only 5\"2' so the length is great for me- i can wear this to work, but it would be pretty short for a tall gal. definitely recommend!"
+        },
+        {
+          "number": 22,
+          "stars": 5,
+          "text": "Such a pretty vintage style dress I just bought this pretty dress at my local retailer after finally deciding to go in the store to try it on. once i saw it on display in the window in the lilac, i already knew i was going to try that one on and take it home though i really love both colors and prints. the dress fit me tts (sz 6, 34d-27-35) and looks absolutely adorable on! it's super soft, light weight but not so much that you don't feel it's worth the price and the design reminds me of the retailer i love. it has a wonderful vinta"
+        },
+        {
+          "number": 23,
+          "stars": 5,
+          "text": "Great dress! This dress looks and feels classy and expensive! every time i wear it out i get compliments on the color and style."
+        },
+        {
+          "number": 24,
+          "stars": 2,
+          "text": "Frumpy - looked like a nightgown on me; maybe  better on someone younger ..."
+        },
+        {
+          "number": 25,
+          "stars": 5,
+          "text": "Beautiful This dress is the perfect combo of flattering, comfort, and quality. i purchased the turquoise color, which is vibrant! this will be my go to dress for spring. the material is super soft, flowy and medium weight. i ordered petite s, probably could have got xs. i love, love, love this dress!"
+        },
+        {
+          "number": 26,
+          "stars": 5,
+          "text": "The best dress ever. This dress is absolute perfection. the quality of the dress is great, the fit is comfortable and it's such a fun summer dress. the slip underneath fits perfectly the outer layer is delicate yet durable."
+        },
+        {
+          "number": 27,
+          "stars": 5,
+          "text": "Beautiful summer dress I saw this dress online and drove to the store to try it on. i love it! i bought the tangerine color which is really red and blue (not black). i am 5'7\", 130 pounds, 34b and i got the xs. the small was too loose in the upper portion and the arm holes were big, like another reviewer reported. i have a long torso and the dress fit perfectly. it's a lovely, soft fabric and i will take it traveling with me as it won't wrinkle (and it's washable).the back is cut low, but surprisingly my bra didn't sh"
+        },
+        {
+          "number": 28,
+          "stars": 5,
+          "text": "Love this dress. i bought is for a tropic vacation my husband and i went on and it was great. i got so many compliments while wearing it, and it was comfortable! dress is a little roomy in the top, but not enough to prevent me from wearing it. i ordered a medium."
+        },
+        {
+          "number": 29,
+          "stars": 5,
+          "text": "Wonderful comfy maxi This is a super cute, adorable and flattering maxi. it's very comfortable and soft. i stayed tts in this dress... the length hit just right .. ...perfect for summer"
+        },
+        {
+          "number": 30,
+          "stars": 4,
+          "text": "I liked it but didn't keep I love all of these dresses, ordered the ivory in 00p on accident, meant to order 0p. was too small, but 0p would have fit. it is flattering, the pattern of lace is great, but i didn't like the color as much in person. i think i would like the blue better."
+        }
+      ]
+    },
+    {
+      "product": 862,
+      "type": "Knits",
+      "summary": "**Customers like**\n- Soft, comfortable fabric that feels gentle on the skin and isn\u2019t clingy\u30101\u3011\u30102\u3011\u30105\u3011\u30106\u3011\u30108\u3011\u30109\u3011\u301013\u3011\u301015\u3011\u301020\u3011\u301030\u3011  \n- Flattering fit that accentuates the waist and looks good on various body types\u30105\u3011\u301011\u3011\u301013\u3011\u301015\u3011\u301020\u3011\u301030\u3011  \n- Versatile styling \u2013 easy to pair with jeans, leggings, or dress up for work\u30101\u3011\u301013\u3011\u301020\u3011\u301024\u3011\u301027\u3011\n\n**Customers complain about**\n- Fit issues: tops run too big, boxy, or have a low V\u2011neck that doesn\u2019t suit many shoppers\u30103\u3011\u301014\u3011\u301016\u3011\u301021\u3011\u301028\u3011\u301029\u3011  \n- Itchy or uncomfortable fabric on some items\u30104\u3011  \n- Sizing runs large, leading to the need to size down or return the product\u301012\u3011\u301019\u3011\u301021\u3011",
+      "problems": [],
+      "tokens": 2929,
+      "average_stars_in_sample": 4.0,
+      "reviews": [
+        {
+          "number": 1,
+          "stars": 5,
+          "text": "Great summer staple Love this top! i have it in the green and i am tempted to go and buy it in the other colors! it is a simple, but cute top that is easy and comfortable to wear. a little dressier than a plain tee."
+        },
+        {
+          "number": 2,
+          "stars": 5,
+          "text": "Great tee! I bought the lavender in my normal large. the fabric drapes wonderfully and does not cling to my midsection. the texture of the fabric is much more interesting than the photos online show. there is beautiful shimmer tot he heather in the color. in my lavender shirt there is pink/gray/lavendar/white/silver depth to the fabric. i plan on getting at least two more colors. \r\n\r\ni recommend washing all shirts like this in a nylon bag in the machine, then line drying. i have done this for years with al"
+        },
+        {
+          "number": 3,
+          "stars": 3,
+          "text": "V-neck is way too low... I sized down one size and it's still too big with the double v-neck style. this is going back."
+        },
+        {
+          "number": 4,
+          "stars": 3,
+          "text": "Too itchy I ordered the blue stripe and white in size large. i didn't like it worn off shoulder but it does stay in place, which is a good thing. and it looks okay worn on the shoulders. i find the fabric so uncomfortable and itchy that i couldn't wait to take it off, immediately. i tried them on again a second time, still hopeful, with the same outcome. sadly, returning."
+        },
+        {
+          "number": 5,
+          "stars": 5,
+          "text": "Love the different stripes I tried on the xs in store, and loved it. stylist said i need xs petite, but otherwise, it looks great. the cut is flattering, the neckline is a tad higher and almost has a mini cowl. the colors are neutral and would love to wear with a nice pair of dark flared pants. or skinnies. so at 115 lbs, 30dd, i would go with xs petite( i am below 5'2\"). fabric is very soft too..."
+        },
+        {
+          "number": 6,
+          "stars": 5,
+          "text": "Cardigan I was on the fence about this cardigan. once i got it in the mail, it's cute! it will go great with a long tank or longer t-shirt. worth the sale price! i ordered a small and is true to size."
+        },
+        {
+          "number": 7,
+          "stars": 1,
+          "text": "Print ? The print doesn't necessarily works for everybody."
+        },
+        {
+          "number": 8,
+          "stars": 5,
+          "text": "Ruffle detailing is high quality. I love the neckline with the pleated ruffles and tie. it's graceful and distinctive yet still understated."
+        },
+        {
+          "number": 9,
+          "stars": 4,
+          "text": "I love this fabric, it is comfortable and forgiving. as i prefer jewel tone colors the sapphire is great. i wish it would be offered in red, like the cowl neck long sleeve tee. with that said, i thought the sleeve length on this might be odd, and while i wish it were a few inches longer (3/4 sleeved). the only reason i haven't given it five stars is that i haven't laundered it enough to verify the quality."
+        },
+        {
+          "number": 10,
+          "stars": 3,
+          "text": "Okay top I ordered this top online in two colors, and kept the berry color. i liked it while trying it on. when i wore it an entire day, the top just didn't look that good. it wasn't flattering, and it focused on the bad areas despite being loose fitting. it didn't seem very flattering. i wore it for one day and am not happy with my purchase. i wish i could send it back but i already wore it. the fit just isn't very flattering. it is loose but focuses on the curves not in a good way if you are curvy."
+        },
+        {
+          "number": 11,
+          "stars": 4,
+          "text": "Lovely I am a fan of flutter sleeves, always have been. however, at 42 years old i sometimes feel as if i can't carry them off. not the case with this shirt. bordeaux has found a way to balance just sleeve with femininity and maturity. i'm a size 12 in jeans and tops. i ordered s large and it fit beautifully. very flattering."
+        },
+        {
+          "number": 12,
+          "stars": 5,
+          "text": "Love this! Currently wearing right now :)\r\npurchased during the first days of the tag sale. runs large (i.e. i typically wear m-l, and ended up going with a small!). definitely need a tank underneath, as the hook does not close the top of fully. like the blue color; the pink is more of a peach and made me look incredibly washed out.\r\na must at the tag sale price!"
+        },
+        {
+          "number": 13,
+          "stars": 5,
+          "text": "Love it. This is a beautiful top, the fit is very flattering. i'm tall with broad shoulders and the sleeves hit just above my elbow. i wear it on the weekends and to work...very versatile. i washed it in the washing machine and hung to dry, it's the same size and no fading..not sure about the others below with shrinkage issues. highly recommend it!"
+        },
+        {
+          "number": 14,
+          "stars": 3,
+          "text": "Just ok I wanted to love this sweater but the fit is off slightly. i ordered my regular size xs and the chest/shoulder area fits nice but the waist comes very tight and not flattering to wear unless style similar to the model with a tucked in look. nice color and decent quality fabric but not my favorite fit. going back to the store."
+        },
+        {
+          "number": 15,
+          "stars": 5,
+          "text": "In love with this top! This top is amazing! i originally ordered it in small, which fit, but opted for a large for the option of wearing it more off or the shoulder. the large fit perfect! great length for leggings and can wear both off the shoulder or just one... can't wait for fall! for reference, i'm 135 lbs, 34b."
+        },
+        {
+          "number": 16,
+          "stars": 4,
+          "text": "Agree with others; not for long torsos Like others, i think this is just lovely on so many levels. however...\r\n____________\r\npros:\r\n- great color, will match with many things.\r\n- great design at the sleeves and overall.\r\n- the \"v-neck\" part isn't too low.\r\n- fabric is pretty comfortable and breathable for the most part.\r\n_____________\r\ncons:\r\n- it is boxy/wide. for my height and weight, the medium fit well, but i noticed it made my torso look shorter. plus, i'm a 36c (not huge, but to retailer's standards, i've had issues with things b"
+        },
+        {
+          "number": 17,
+          "stars": 5,
+          "text": "Comfortable, unique, polished pullover top I love this top! the fit is perfect and i particularly like the longer back. there is a split between the shorter front and longer back which is brilliant so you can move and sit without it pulling around your bum. looks great with skinny jeans or with leggings. it is very light weight and is perfect for spring. the sleeves are slightly fitted and very comfortable. the quality and construction is great. i am 5 feet and got a petite xs which is perfect."
+        },
+        {
+          "number": 18,
+          "stars": 5,
+          "text": "Love this layering piece! a little low cut for my personal comfort, but a tank underneath works great."
+        },
+        {
+          "number": 19,
+          "stars": 1,
+          "text": "This shirt runs gigantic and it's not even cute. i.'m done buying retailer online."
+        },
+        {
+          "number": 20,
+          "stars": 5,
+          "text": "Cute, comfy and flattering I love this top so much i bought it in 3 colors. the material is so soft and comfortable. has a slight fitting in the waist to make it very flattering. you can wear the next as pictured or button it up and slouch it and it looks great both ways. perfect with jeans or dress it up with slacks. just wish it wasn't dry clean only."
+        },
+        {
+          "number": 21,
+          "stars": 3,
+          "text": "Too big! I wear a size 4 and i ordered the small for this top. it is huge and gave me a maternity-look that i wasn't going for. i was hoping for a loose, body-skimming fit as shown on the model in the picture but that wasn't happening with this top."
+        },
+        {
+          "number": 22,
+          "stars": 5,
+          "text": "Great ahirt Just got this in the mail today. very pretty, soft and comfortable. i could probably have sized down, but it fits fine. for reference, i'm 5'4\", 138 lbs and i got an xs. grab this while it's on sale!"
+        },
+        {
+          "number": 23,
+          "stars": 5,
+          "text": "I love everything about this top! the fabric, the color, the fit! great top for spring and summer!"
+        },
+        {
+          "number": 24,
+          "stars": 5,
+          "text": "Cute to wear with leggings. i like that it's easy to just throw on. it's fitted at the top and easy to chase kids around but doesn't look too momish or sloppy."
+        },
+        {
+          "number": 25,
+          "stars": 1,
+          "text": "Love the fabric of this shirt even though it was thinner than i expected. it is soft to the skin and flattering. however i returned it because it is made for women with long torso and shorter shoulders."
+        },
+        {
+          "number": 26,
+          "stars": 5,
+          "text": "Cute top This top is cute and comfortable. i did order a size larger than i would normally wear. i usually wear a size small but i had to buy a medium (5'7\", 145lbs, 34b)."
+        },
+        {
+          "number": 27,
+          "stars": 5,
+          "text": "Another perfect tee for atlanta's hot weather! Gorgeous soft colors that can be worn with many things. lightweight fabric with beautiful detailed finish to the neckline. i purchased at my local retailer store along with the baroque tee (that i purchased in a smaller size because of the differences in the design of the two shirts). highly recommend both!"
+        },
+        {
+          "number": 28,
+          "stars": 2,
+          "text": "Not what i was expecting... I was expecting a tee shirt, but the material is more of light sweater knit. in the end it wasn't the fabric that was the deal breaker...it was the fit. in my regular size it is too wide and boxy through the body. i also felt like the arms are too big as well. it's going back and i am not going to bother ordering it in a smaller size. it's a shame because the embroidery really is lovely."
+        },
+        {
+          "number": 29,
+          "stars": 3,
+          "text": "Soft but felt like robe More importatn, super soft matieral and comfortbale, hwoever, when i put it on, ilfelt like i was wearing a robe... i do like the detial in the fabric, but jsut dind't feel right as cardigan. maybe purchase if you are looking for a light robe.\r\n\r\ntrue to size, tried on xs, maybe petite would work too."
+        },
+        {
+          "number": 30,
+          "stars": 5,
+          "text": "Flattering and comfortable! I love this top. i am always looking for tops that are comfortable and work as basics. the material is super soft and not too clingy. it feels like pajamas, but looks very polished. i am a little wide in the stomach and bust, but this didn't look boxy. i got these in all 3 colors."
+        }
+      ]
+    },
+    {
+      "product": 1094,
+      "type": "Dresses",
+      "summary": "**Customers like**\n- Flattering and feminine silhouette that looks good on many body types\u30102\u3011\u30103\u3011\u30106\u3011\u30107\u3011\u301012\u3011\u301013\u3011\u301017\u3011\u301024\u3011\u301027\u3011\u301028\u3011  \n- Comfortable fabric that feels soft and moves well\u30102\u3011\u301012\u3011\u301023\u3011\u301028\u3011\u301030\u3011  \n- Versatile style suitable for work, parties, and special events\u301017\u3011\u301024\u3011\u301027\u3011\u301028\u3011  \n- High perceived quality and attractive design details\u30103\u3011\u301013\u3011\u301024\u3011\u301028\u3011\u301029\u3011\n\n**Customers complain about**\n- Zippers are faulty or difficult to use\u30104\u3011\u30108\u3011\u301021\u3011  \n- Inconsistent sizing \u2013 runs large or small depending on style\u30102\u3011\u30104\u3011\u30106\u3011\u30107\u3011\u30109\u3011\u301014\u3011\u301015\u3011\u301026\u3011  \n- Length or waist placement often off, especially for petite or tall customers\u30105\u3011\u301010\u3011\u301015\u3011\u301019\u3011\u301020\u3011\u301025\u3011  \n- Fabric can be heavy or see\u2011through, affecting comfort and modesty\u30105\u3011\u30106\u3011\u301015\u3011\u301016\u3011",
+      "problems": [],
+      "tokens": 3389,
+      "average_stars_in_sample": 4.1,
+      "reviews": [
+        {
+          "number": 1,
+          "stars": 1,
+          "text": "Dress just did not fit will around the hips.  also the string belt was defective - basically about to come off.  looks like someone may have wore it and returned it.  was not flattering at all."
+        },
+        {
+          "number": 2,
+          "stars": 5,
+          "text": "Warm I love sweater knit dresses and this the first one i've owned with a flare style that works. pattern placement is gorgeously done and is very slimming in a non-obvious way. i think the fabric is soft and warm. i wish the scoop neckline was a tad bit higher from a modesty standpoint. you may want to size down if you're not busty. i am 5'3\" and m petite was the perfect length on me. shout out to the reno distribution center for getting this amazing dress to me in 1.5 days?!?!?!!!"
+        },
+        {
+          "number": 3,
+          "stars": 5,
+          "text": "Simple & beautiful I tried on this dress in store and was amazed by the quality and simple structure of the dress. bought it with no hesitation."
+        },
+        {
+          "number": 4,
+          "stars": 1,
+          "text": "Great dress but not functional I loved this dress. it runs small (i'm normally a 2) so i had to get a 4. in the fitting room, the zippers got stuck a lot. i assumed it was just from the way the waist was sewn in. finally i found a dress that would zip pretty well. \r\n\r\ni went to put on this dress for my rehearsal dinner the night before my wedding. my fiance and i tried in vain for 20 minutes to try to zip it up... and then it broke. the part that was zipped became unzipped and the zipper had no where to go. it was awful. i co"
+        },
+        {
+          "number": 5,
+          "stars": 4,
+          "text": "This dress is adorable, but it unfortunately didn't work for me. i agree with the reviews that stated the fabric is very heavy"
+        },
+        {
+          "number": 6,
+          "stars": 5,
+          "text": "Fit and flattering Gorgeous dress. ordered the orange in an xs. i'm usually a small in retailer but the reviews accurately assessed this dress to run large. i'm 5'7\" about 140lbs and this dress is just above my knee. very flattering and feminine. only issue is that the bottom is a thin material that can be see through in the right light..."
+        },
+        {
+          "number": 7,
+          "stars": 4,
+          "text": "Beautiful summer dress I was unsure about this dress when i first tried it on. the color is gorgeous, it is flowy and beautiful. it hits just below the knee (i am tall), which is something i am not used to. i hadn't decided on it, but my husband loves it and that's all that matters! it is very feminine and pretty. i normally wear a 0, but ordered a 00- it fits just slightly loose, which is the style this dress is going for."
+        },
+        {
+          "number": 8,
+          "stars": 4,
+          "text": "Should be recalled because of faulty zippers I agree with the other reviewers. i ordered 2 of these but had to return both because the zippers didn't work. when i returned them, the saleslady said many people had problems with them."
+        },
+        {
+          "number": 9,
+          "stars": 5,
+          "text": "I ordered this dress with great expectations after coveting one in a store, but unfortunately it did not work for me. the fabric is a stretch cotton jacquard which is absolutely beautiful, and the colors are gorgeous. i do not think it runs big, i sized up and it still fit me like a sausage casing. if you are tall and thin with no bulges, this dress is for you."
+        },
+        {
+          "number": 10,
+          "stars": 3,
+          "text": "Accented all the wrong spots I ordered the geometric, blue/red pattern in a small regular. the material was soft and comfortable. it is a stand-out piece but unfortunately, it made my stomach look like it was sticking out too much. the neck line did not stay flat against my chest which resulted in an ill-fitting, bunched up look. i returned this one. for reference, i'm 5'4\" 120lbs 34 a."
+        },
+        {
+          "number": 11,
+          "stars": 4,
+          "text": "Stylish jumpsuit! Really liked the styling on this jumpsuit. it looks great on, the lattice back is unusual. i had been looking for a little black jumpsuit for the longest time and this fits the bill. just wish the fabric wasn't polyester. on the down side the top buttons are really hard to put on and take off. if you take care of your nails, it could do a number on them. the bottom buttons are easier. can only imagine a struggle when trying to take this off in an emergency bathroom break!"
+        },
+        {
+          "number": 12,
+          "stars": 5,
+          "text": "Comfortable and classic I got the orange dress and find it super comfortable and flattering. i dress it up with a one-inch taupe belt and taupe wedge shoes. it moves beautifully, i can wear a regular bra and it doesn't show. i got an xs regular and the hemline hits 6\" above my ankles. i'm 5' 3\", 33-26-35 and normally take a size 2 or 0. i'm long waisted, so often a petite will be short-waisted on me. the seam actually comes just below the bust line on me, unlike on the model. on days when i'm a bit bloated, i can wear"
+        },
+        {
+          "number": 13,
+          "stars": 5,
+          "text": "Perfect lines The lines on the dress are lovely. the material is a nice thick jersey, which can be body-hugging, but mostly on top. it falls beautifully and looks good with heels and flats and boots. i am xs or s depending on the dress, and i got the xs in this one."
+        },
+        {
+          "number": 14,
+          "stars": 3,
+          "text": "Runs small in waist, sleeves and big in shoulders This dress felt small in torso and waist and suffocating in sleeves ( i do have average athletic arms). but the shoulders were cut so wide that one side was falling off, as i fix, one shoulder, another will slide down.\nthe material is nice but since it is not lined, it feels inexpensive, disposable."
+        },
+        {
+          "number": 15,
+          "stars": 4,
+          "text": "Gorgeous big floral This is a beautiful dress, considering it is made from polyester. that being said, the material has a nice finish and looks like it could be silk. it's a flattering cut (other than being a tad short-waisted) and hangs well. it was also a bit tight through the bust. unfortunately, if you are on the taller side, it tends to be high waisted and short in length.my daughter is 5'11\" and a size 10. the medium fit best, although because of the length, she is reluctantly returning it. sad, because it ha"
+        },
+        {
+          "number": 16,
+          "stars": 3,
+          "text": "Great dress but... Loved this dress and ordered it based on glowing reviews. ordered size large because i weigh 155 pounds and have a large 34g bust. the dress skimmed nicely over my body but the baby doll style fit loosely and made me look really wide from the side. i probably could have sized down for a better fit, but it might have just emphasized my bust. the fabric has a substantial weight and it's lined. best as a fall, winter dress. the embroidery is beautiful. i disliked the intense black color around my f"
+        },
+        {
+          "number": 17,
+          "stars": 5,
+          "text": "I love this dress! perfect for both work and play and can be worn in all seasons thanks to the sleeves."
+        },
+        {
+          "number": 18,
+          "stars": 5,
+          "text": "Heads up the sleeves are a bit tricky I love this dress, it is very photo friendly which is a big plus for me. i am not the tallest person, 5'4\" but i had to be careful not to get my sleeves in the food i was preparing. perhaps the sleeve length is a bit longer on me, but i had to be very cautious while trying to put the finishing touches on our holiday feast. it's just something to be aware of. i suggest sushi or a nice cheese plate if you want to wear it as the hostess."
+        },
+        {
+          "number": 19,
+          "stars": 3,
+          "text": "Petite ladies avoid! I fell in love with this dress in the store and have been so excited to receive my size in the mail, but the proportions are all off! even the petite size is too long in the torso, and the regular is laughable for anyone that isn't an amazon princess. and i'm not even that short (5'4\")!\n\ncurvy ladies, also keep in mind that though the rest of the dress stretches nicely, the grosgrain ribbon detailing in the midsection does not, and will cut into any extra flesh hiding out on those hips. i would"
+        },
+        {
+          "number": 20,
+          "stars": 3,
+          "text": "Beautiful design I really wanted to love this everything about this piece. especially after reading all of the great review i was so excited and looking forward to getting this dress. unfortunately it just did not work out. i ordered a large and it fit fine but the dress did not give me the faltering shape i had read about and was hoping for. it literally just hung on me and made me look wider. sadly i had to return this."
+        },
+        {
+          "number": 21,
+          "stars": 5,
+          "text": "Tried and bought this in the store! loved it. my normal size 4 worked great. little word to the wise, be careful zipping it up, which is a little tricky. the first one i grabbed had a broken zipper. just takes a little work getting it up bc the fabric is thicker."
+        },
+        {
+          "number": 22,
+          "stars": 5,
+          "text": "Sweet I have no where to wear this pretty spring time inspired dress.  fits just as pictured, except that i'm short.  i ordered the 10p so my 36dd chest and wide rib cage fit comfortably.  i'm saving this dress for easter or a fancy bridal shower."
+        },
+        {
+          "number": 23,
+          "stars": 5,
+          "text": "Cute and comfortable This dress is easy to dress up or down, and is very comfortable."
+        },
+        {
+          "number": 24,
+          "stars": 5,
+          "text": "Statement dress! This dress did not impress me when i was browsing the website online. when i went to a store, though, the colors struck me as really vibrant and earthy, and i wanted to give it a chance. i tried it on and it fit like a glow! i am a 5'1'', 100 pounds, and got an xxs p which was a perfect fit. the length was great for me (petite size) and did not need altering. the online photo may not do justice to the little details on this dress. definitely a very high quality dress that i would categorize as a"
+        },
+        {
+          "number": 25,
+          "stars": 3,
+          "text": "Bad fit for me This dress had so much promise from the picture. i loved the midi length, color, and fascinating waist detail. i ordered online, so there was no way to try on before purchasing. the fit was disappointing. it fell in an unflattering manner at every point; a tad too low at the waist; a tad too long at the shin. just kind of saggy all around. bummed, but this is not to say it wouldn't fit someone with a different body shape better. the quality of fabric is nice, and the color is lovely."
+        },
+        {
+          "number": 26,
+          "stars": 5,
+          "text": "Wonderful I love this dress! picked one up in store at 20% off--even better. i'm 6', 160lbs and 40-29-41, and i did find the waist runs a bit wide. because i'm tall, i think the length was a plus, but a shorter person would definitely want to go with a petite. i usually wear an 8-10 but bought a 6 in this dress, so i think it runs a tad large. the fabric is weighty enough to hide minor lumps and bumps, but i'll be wearing shapewear anyway. the pattern is perfectly aligned (just like the online images) and"
+        },
+        {
+          "number": 27,
+          "stars": 5,
+          "text": "Great autumn dress I needed a dress to go to a reunion party(not hs) and this fit the bill perfectly. it fits perfectly and its short but not too short. it is a great work dress or change your accessories and its  perfect for out to dinner."
+        },
+        {
+          "number": 28,
+          "stars": 5,
+          "text": "Timeless dress This dress is beautiful and timeless. i wore it to a wedding and received so many compliments. i love how i can also wear it to so many other engagements. i plan to wear it for mother's day brunch, a friend's wedding shower, and know that the clasic cut will be a staple in my closet for years to come. the quality is what you expect for the price and is well worth your investment."
+        },
+        {
+          "number": 29,
+          "stars": 4,
+          "text": "I have an hourglass shape and this dress is a good fit. i think this dress looks better in person than it does in pictures. however, i'm concerned about washing it with that stark fabric and color change."
+        },
+        {
+          "number": 30,
+          "stars": 4,
+          "text": "Pretty The fabric is great and the cut is flattering. i have dds, so it pulls a little in the middle. you can just cut from the inside to release the pulling thread."
+        }
+      ]
+    }
+  ]
+}

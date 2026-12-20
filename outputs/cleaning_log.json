@@ -1,0 +1,30 @@
+[
+  [
+    "Raw rows",
+    1067371
+  ],
+  [
+    "Sheets overlapped (1-9 Dec 2010)",
+    1044848
+  ],
+  [
+    "Exact duplicate rows",
+    1033036
+  ],
+  [
+    "Not a product (postage, fees, vouchers)",
+    1027235
+  ],
+  [
+    "Cancellation rows",
+    1009320
+  ],
+  [
+    "Zero or negative quantity or price",
+    1003357
+  ],
+  [
+    "Sales later cancelled in full",
+    997334
+  ]
+]
