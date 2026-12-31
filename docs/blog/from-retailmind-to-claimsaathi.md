@@ -1,13 +1,12 @@
 # From shop reviews to rejected health claims
 
-*Part 1 of the ClaimSaathi build log. 1 January 2027.*
+*Part 1 of the build log. 1 January 2027.*
 
 My last project could answer "do any clothes shrink?" and show the reviews behind its answer.
-My next one starts from a harder question: **my health insurance claim was rejected, does that look fair?**
+The next idea started from a harder question: **my health insurance claim was rejected, does that look fair?**
 
-This post covers what I built in RetailMind Lite, what broke, and what I am taking into ClaimSaathi.
-ClaimSaathi is still at the design stage. There is no code to show yet.
-It is also a working name: a separate company called [Claim Saathi](https://claimsaathi.co.in) already exists, with no
+This post covers what I built in RetailMind Lite, what broke, and what I planned to take into that idea, called ClaimSaathi.
+It never got past the design stage. A separate company called [Claim Saathi](https://claimsaathi.co.in) already exists, with no
 connection to this project.
 
 ## Why rejected claims
@@ -50,7 +49,7 @@ alarms against 111. Clothing customers often write "size down" in a happy review
 **Installing broke on newer Python.** One library was pinned to a file for Python 3.12 only, so newer versions failed.
 Each Python version now gets its own file.
 
-**A perfect test score hid mistakes.** This is the one that matters most for ClaimSaathi. In its second test run the
+**A perfect test score hid mistakes.** This is the one that matters most for any later project. In its second test run the
 chatbot behaved as planned on all 20 questions: it answered with sources, said "I do not know", or refused a trick.
 Then the 14 real answers were read against their sources, and 4 had a clear slip:
 
@@ -61,23 +60,21 @@ Then the 14 real answers were read against their sources, and 4 had a clear slip
 
 The code checked that every cited review existed. It could not check that the review said what the answer claimed.
 
-## What I am taking into ClaimSaathi
+## What I planned to take into ClaimSaathi
 
 A wrong answer about a dress is annoying. A wrong answer about a hospital bill could cost someone money, or stop them
-from appealing. So these are the starting rules:
+from appealing. So these were the starting rules:
 
 1. **Quote the rule, not just its number.** A reader should see the exact words an answer rests on.
 2. **Check the meaning as well as the source.** "The rule exists" and "the rule says this" are separate tests.
 3. **Allow "I can't tell".** Some rejections cannot be judged from a letter alone.
-4. **Write the test cases first.** They will be made-up claims with expected answers, never a real person's papers.
-5. **Keep a person in charge.** ClaimSaathi can draft an appeal. A person decides whether to send it.
+4. **Write the test cases first.** They would be made-up claims with expected answers, never a real person's papers.
+5. **Keep a person in charge.** The tool could draft an appeal. A person would decide whether to send it.
 
-It will give general information, not legal advice.
+## What happened next
 
-## What comes next
-
-The next step is the design: which official Indian insurance rules apply, how a rejection letter is matched to them, and
-which free tools can run it. [Part 2](designing-claimsaathi.md) covers the proposed choices.
+I designed ClaimSaathi, tested what was already on the market, and dropped it before writing any code.
+[Part 2](why-i-dropped-claimsaathi.md) explains why.
 
 ---
 
