@@ -7,6 +7,8 @@ My next one starts from a harder question: **my health insurance claim was rejec
 
 This post covers what I built in RetailMind Lite, what broke, and what I am taking into ClaimSaathi.
 ClaimSaathi is still at the design stage. There is no code to show yet.
+It is also a working name: a separate company called [Claim Saathi](https://claimsaathi.co.in) already exists, with no
+connection to this project.
 
 ## Why rejected claims
 

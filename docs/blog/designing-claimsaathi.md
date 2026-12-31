@@ -5,6 +5,9 @@
 ClaimSaathi will check whether a rejected Indian health insurance claim looks fair. This post covers the proposed design.
 **Nothing here has been built or tested yet**, so read it as a plan that may change.
 
+ClaimSaathi is a working name. A separate company, [Claim Saathi](https://claimsaathi.co.in), already offers a similar service,
+and this project has no connection with it.
+
 ## The answer it gives
 
 A person adds their rejection letter and policy. ClaimSaathi gives one of three answers: **looks fair**,
@@ -33,6 +36,15 @@ can be tested. So the work is split: AI reads the letter and explains the result
 6. **Explain.** AI writes the answer from those results only. Code hides any quote that isn't word for word in its source.
 7. **Draft.** If the rejection looks questionable, AI drafts a letter to the insurer.
 8. **Approve.** The person edits it, approves it and sends it themselves. The app never contacts anyone.
+
+## Others are working on this too
+
+[Claim Saathi](https://claimsaathi.co.in) and [Policy Check](https://policycheck.online/) already help people with health
+policies and rejected claims, and [Bima Nyay](https://github.com/Sarcastic-Soul/bima-nyay) is an open source project in the
+same area. They exist today and this is only a design, so I can't claim it is better.
+
+It is meant to be different by doing one narrow job: checking whether a rejection was allowed under the rule in force on that
+case's dates. It should also say so plainly when the insurer looks right.
 
 ## What the research changed
 
