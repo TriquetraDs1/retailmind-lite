@@ -118,6 +118,8 @@ def sales_page():
 
 
 def churn_page():
+    from reasons import explain, get_pushes
+
     st.title("Customers who may stop buying")
     risk, saved = load_risk(), load_model()
     results = json.loads((ROOT / "outputs" / "churn_results.json").read_text())
@@ -133,15 +135,20 @@ def churn_page():
     st.subheader("Customers to contact first")
     minimum = st.slider("Only customers who spent at least (£)", 0, 10000, 1000, step=250)
     view = risk[risk["total_spent"] >= minimum].head(50).reset_index()
+    pushes = get_pushes(saved, view)
+    # The single fact that raised each customer's risk the most.
+    raised_only = pushes.clip(lower=0)
+    view["reason"] = ["; ".join(explain(view.loc[i], raised_only.loc[i], 1)[0]) for i in view.index]
     view["total_spent"] = view["total_spent"].round().astype(int)
     view["churn_risk"] *= 100           # show 0.79 as 79%
-    st.dataframe(view[["customer_id", "churn_risk", "total_spent", "n_orders", "recency_days"]],
+    st.dataframe(view[["customer_id", "churn_risk", "reason", "total_spent", "n_orders", "recency_days"]],
                  hide_index=True, column_config={
         "customer_id": st.column_config.NumberColumn("Customer", format="%d"),
         "churn_risk": st.column_config.ProgressColumn("Churn risk", min_value=0, max_value=100, format="%.0f%%"),
         "total_spent": st.column_config.NumberColumn("Total spent (£)", format="localized"),
         "n_orders": st.column_config.NumberColumn("Orders", format="%d"),
-        "recency_days": st.column_config.NumberColumn("Days since last order", format="%d")})
+        "recency_days": st.column_config.NumberColumn("Days since last order", format="%d"),
+        "reason": st.column_config.TextColumn("Main reason for the risk")})
 
     st.subheader("Look up one customer")
     customer = st.selectbox("Customer number", sorted(risk.index))
@@ -151,6 +158,14 @@ def churn_page():
     cards[1].metric("Days since last order", f"{row['recency_days']:.0f}")
     cards[2].metric("Orders", f"{row['n_orders']:.0f}")
     cards[3].metric("Total spent", f"£{row['total_spent']:,.0f}")
+
+    raised, lowered = explain(row, get_pushes(saved, risk.loc[[customer]]).loc[customer])
+    st.write("**Why this score?** The three facts that moved it most:")
+    if raised:
+        st.write("Raised the risk: " + "; ".join(raised) + ".")
+    if lowered:
+        st.write("Lowered the risk: " + "; ".join(lowered) + ".")
+    st.caption("These reasons explain the model's score. They do not prove why a customer stays or leaves.")
 
 
 def separate_shop_note():

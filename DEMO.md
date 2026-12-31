@@ -6,7 +6,7 @@ Open the app and these pages before you start recording. Say it in your own word
 |---|---|---|
 | 0:00 | Title | "Online shops lose customers silently. My app helps a manager see sales, spot customers who may leave, and learn from reviews." |
 | 0:30 | Sales, choose France | "This is two years of real orders from a UK gift shop. I removed cancelled orders, test rows and repeats first." |
-| 1:00 | Churn | "The model is right 71% of the time on customers it had never seen, against 51% for guessing. So I use it to decide who to contact first." |
+| 1:00 | Churn | "The model is right 71% of the time on customers it had never seen, against 51% for guessing. So I use it to decide who to contact first. It also gives the reasons for each score." |
 | 1:45 | Reviews | "These reviews come from a different shop, a clothing shop. My model catches 82% of unhappy reviews." |
 | 2:10 | Type "Not bad at all" | "It also makes mistakes. It adds up words, so it misreads this sentence." |
 | 2:30 | Ask the reviews | "The chatbot finds reviews by meaning, answers from them, and shows its sources." |

@@ -63,7 +63,7 @@ If SQL and Pandas disagree, the script stops. Two methods that agree are stronge
 
 **Question 2:** why are products in their own table, instead of repeating the name on every invoice line?
 
-## Lesson 3: Predicting churn (`src/churn.py`)
+## Lesson 3: Predicting churn (`src/churn.py`, `src/reasons.py`)
 
 **Problem:** customers never say goodbye. We want to guess who is leaving while there is still time to act.
 
@@ -77,6 +77,11 @@ The model gives a 12% churn risk, which makes sense for someone who orders often
 
 The scores: on unseen customers the model is right 71% of the time, against 51% for always guessing the bigger group.
 That is useful for deciding who to contact first. It is not a certainty.
+
+**Why did a customer get that score?** Think of a tug of war. Each fact pulls the risk up or down, and `reasons.py`
+turns the three strongest pulls into words. Customer 12818 has a 79% risk because of 1 order in total, the last one
+261 days ago, and £0 spent in the last 90 days. The numbers come from the model itself, not from a chatbot, so nothing is
+made up. But they explain the model, not the person: we still do not know why the customer stopped.
 
 **Try it:** run `python -m pytest -k future`, then read `test_features_never_see_the_future`.
 

@@ -33,6 +33,7 @@ python src/clean.py          # Day 4 and 7: cleaning rules
 python src/questions.py      # Day 4: ten questions with Pandas
 python src/sql_answers.py    # Day 6: SQLite database, five answers in SQL
 python src/churn.py          # Day 7 and 8: features and models
+python src/reasons.py        # the reasons behind two customers' scores
 python src/load_reviews.py   # Reviews: load and clean the clothing reviews
 python src/sentiment.py      # Reviews: find the negative ones (about a minute)
 python src/compare_transformer.py   # Reviews: our model against a ready-made one (268 MB, downloaded once)
@@ -52,7 +53,7 @@ python -m pytest             # the tests
 2. `src/questions.py`: after trying the Day 4 exercise
 3. `src/charts.py` and `app.py`: Day 5
 4. `src/sql_answers.py`: Day 6
-5. `src/churn.py`: Days 7 and 8
+5. `src/churn.py`: Days 7 and 8, then `src/reasons.py`: why a customer got their score
 6. `src/load_reviews.py`, `src/sentiment.py`, then `src/compare_transformer.py`: sentiment
 7. `src/llm.py`, `src/summarise.py`, `src/extract.py`: using an LLM
 8. `src/search.py`, `src/chatbot.py`, `src/evaluate.py`: the chatbot
