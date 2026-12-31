@@ -43,8 +43,8 @@ can be tested. So the work is split: AI reads the letter and explains the result
 policies and rejected claims, and [Bima Nyay](https://github.com/Sarcastic-Soul/bima-nyay) is an open source project in the
 same area. They exist today and this is only a design, so I can't claim it is better.
 
-It is meant to be different by doing one narrow job: checking whether a rejection was allowed under the rule in force on that
-case's dates. It should also say so plainly when the insurer looks right.
+The ideas in this post aren't new either. Other projects already pick the rule by date and keep AI away from the decision.
+So the open question is where this project can add something, and that may change who it is for.
 
 ## What the research changed
 
