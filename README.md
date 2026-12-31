@@ -5,6 +5,8 @@
 A sales dashboard and customer churn predictor built on two years of real orders from a UK online gift shop.
 It also reads clothing reviews: a model spots unhappy customers, and a chatbot answers questions and shows its sources.
 
+**Watch the demo:** [2 minute 30 second video](demo/retailmind_demo.mp4)
+
 **Two separate datasets.** The sales and churn parts use the UK gift shop. The reviews come from a different,
 anonymous online clothing shop, so a review can never be linked to a sale or a customer here.
 

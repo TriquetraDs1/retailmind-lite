@@ -1,5 +1,8 @@
 # Demo script (about 4 minutes)
 
+A finished 2 minute 30 second video is in [demo/retailmind_demo.mp4](demo/retailmind_demo.mp4). It uses a computer voice.
+Use the script below if you want to record your own, or if you are asked to present live.
+
 Open the app and these pages before you start recording. Say it in your own words.
 
 | Time | Show | Say |

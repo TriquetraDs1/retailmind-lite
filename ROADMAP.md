@@ -20,11 +20,12 @@ Then you explain it back. We start the next stage only after you say yes.
 | Docker (optional) | File written, not tried | Docker Desktop fails to open on this laptop |
 | App online | [Live](https://triquetrads1-retailmind-lite-app-sqgqn5.streamlit.app) | |
 | Learn all 12 lessons | In progress | Explain each file back |
-| Report, demo, submit | Demo script written | Record it, submit by 15 January |
+| Report and demo | Done ([video](demo/retailmind_demo.mp4)) | |
+| Submit | Not yet | Submit by 15 January |
 
 ## Part B: After submission, one at a time
 
-These can be added here or used in your next project, which you will build yourself with Claude as a guide.
+These can be added here or used in your next project, which you will build yourself with Claude as a guide. Its plan is in `NEXT_PROJECT.md`.
 
 1. **An agent with LangGraph.** It picks the right tool for a question: sales database, churn list or review search.
    This is a real use for an agent, because the steps depend on the question.

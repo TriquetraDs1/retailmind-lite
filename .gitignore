@@ -16,3 +16,6 @@ data/processed/*
 __pycache__/
 .pytest_cache/
 .venv/
+
+# A copy of the video without a voice, kept on this laptop only
+demo/retailmind_demo_no_voice.mp4
