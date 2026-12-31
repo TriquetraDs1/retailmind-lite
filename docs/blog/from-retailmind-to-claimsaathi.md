@@ -75,7 +75,7 @@ It will give general information, not legal advice.
 ## What comes next
 
 The next step is the design: which official Indian insurance rules apply, how a rejection letter is matched to them, and
-which free tools can run it. Part 2 will cover those choices, including any that turn out to be wrong.
+which free tools can run it. [Part 2](designing-claimsaathi.md) covers the proposed choices.
 
 ---
 
